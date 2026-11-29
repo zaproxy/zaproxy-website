@@ -2,33 +2,33 @@
 ---
 - name: Windows (64) Installer
   id: win-64-i
-  size: 244 MB
-  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2_17_0_windows.exe
+  size: 253 MB
+  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2_17_1_windows.exe
 - name: Windows (32) Installer
   id: win-32-i
-  size: 244 MB
-  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2_17_0_windows-x32.exe
+  size: 253 MB
+  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2_17_1_windows-x32.exe
 - name: Linux Installer
   id: nix-i
-  size: 236 MB
-  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2_17_0_unix.sh
+  size: 244 MB
+  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2_17_1_unix.sh
 - name: Linux Package
   id: nix-p
-  size: 233 MB
-  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2.17.0_Linux.tar.gz
+  size: 241 MB
+  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2.17.1_Linux.tar.gz
 - name: macOS (Intel - amd64) Installer
   id: osx-i
-  size: 260 MB
-  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2.17.0.dmg
+  size: 270 MB
+  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2.17.1.dmg
 - name: macOS (Apple Silicon - aarch64) Installer
   id: osx-aarch64-i
-  size: 264 MB
-  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2.17.0_aarch64.dmg
+  size: 274 MB
+  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2.17.1_aarch64.dmg
 - name: Cross Platform Package
   id: cp-p
-  size: 273 MB
-  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2.17.0_Crossplatform.zip
+  size: 290 MB
+  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2.17.1_Crossplatform.zip
 - name: Core Cross Platform Package
   id: cp-c
-  size: 103 MB
-  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2.17.0_Core.zip
+  size: 105 MB
+  link: https://github.com/zaproxy/zaproxy/releases/download/v2.17.1/ZAP_2.17.1_Core.zip
