@@ -18,9 +18,9 @@ details:
   prev: Pass
 - path: /location/hash/embed.src
   rule: 210000
-  score: 71%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /location/hash/embed.src
   rule: 220009
   score: Pass
@@ -28,9 +28,9 @@ details:
   prev: Pass
 - path: /location/hash/fetch
   rule: 210000
-  score: 71%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /location/hash/fetch
   rule: 220000
   score: Pass
@@ -38,9 +38,9 @@ details:
   prev: Pass
 - path: /location/hash/form.action
   rule: 210000
-  score: 71%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /location/hash/form.action
   rule: 220009
   score: Pass
@@ -48,9 +48,9 @@ details:
   prev: Pass
 - path: /location/hash/iframe.src
   rule: 210000
-  score: 71%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /location/hash/iframe.src
   rule: 220009
   score: Pass
@@ -58,9 +58,9 @@ details:
   prev: Pass
 - path: /location/hash/input.formaction
   rule: 210000
-  score: 71%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /location/hash/input.formaction
   rule: 220010
   score: Pass
@@ -68,9 +68,9 @@ details:
   prev: Pass
 - path: /location/hash/link.href
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/link.href
   rule: 220009
   score: Pass
@@ -78,9 +78,9 @@ details:
   prev: Pass
 - path: /location/hash/object.data
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/object.data
   rule: 220009
   score: Pass
@@ -88,9 +88,9 @@ details:
   prev: Pass
 - path: /location/hash/param.code.value
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/param.code.value
   rule: 220010
   score: Pass
@@ -98,9 +98,9 @@ details:
   prev: Pass
 - path: /location/hash/param.movie.value
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/param.movie.value
   rule: 220010
   score: Pass
@@ -108,9 +108,9 @@ details:
   prev: Pass
 - path: /location/hash/param.src.value
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/param.src.value
   rule: 220010
   score: Pass
@@ -118,9 +118,9 @@ details:
   prev: Pass
 - path: /location/hash/param.url.value
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/param.url.value
   rule: 220010
   score: Pass
@@ -128,9 +128,9 @@ details:
   prev: Pass
 - path: /location/hash/script.href
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/script.href
   rule: 220009
   score: Pass
@@ -138,9 +138,9 @@ details:
   prev: Pass
 - path: /location/hash/script.src
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/script.src
   rule: 220009
   score: Pass
@@ -148,9 +148,9 @@ details:
   prev: Pass
 - path: /location/hash/script.src.partial_domain
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/script.src.partial_domain
   rule: 220009
   score: Pass
@@ -158,9 +158,9 @@ details:
   prev: Pass
 - path: /location/hash/script.src.partial_path
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/script.src.partial_path
   rule: 220009
   score: Pass
@@ -168,9 +168,9 @@ details:
   prev: Pass
 - path: /location/hash/script.src.partial_query
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/script.src.partial_query
   rule: 220009
   score: Pass
@@ -178,9 +178,9 @@ details:
   prev: Pass
 - path: /location/hash/window.open
   rule: 210000
-  score: 71%
-  trend: up
-  prev: Fail
+  score: 43%
+  trend: down
+  prev: 71%
 - path: /location/hash/window.open
   rule: 220002
   score: Pass
@@ -188,9 +188,9 @@ details:
   prev: Pass
 - path: /location/hash/xhr.open
   rule: 210000
-  score: 71%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /location/hash/xhr.open
   rule: 220006
   score: Pass

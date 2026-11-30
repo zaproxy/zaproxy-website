@@ -249,8 +249,8 @@ details:
   standard_trend: stable
   standard_prev: Fail
   ajax: 71%
-  ajax_trend: up
-  ajax_prev: 43%
+  ajax_trend: stable
+  ajax_prev: 71%
   client: Pass
   client_trend: stable
   client_prev: Pass
@@ -362,8 +362,8 @@ details:
   ajax_trend: stable
   ajax_prev: Fail
   client: Pass
-  client_trend: up
-  client_prev: 86%
+  client_trend: stable
+  client_prev: Pass
 - path: /score/js-events/06-dialog-modal
   scheme: http
   standard: Pass
@@ -622,8 +622,8 @@ details:
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: 43%
-  ajax_trend: stable
+  ajax: 71%
+  ajax_trend: up
   ajax_prev: 43%
   client: Pass
   client_trend: stable
@@ -633,9 +633,9 @@ details:
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: 43%
-  ajax_trend: down
-  ajax_prev: 57%
+  ajax: 57%
+  ajax_trend: up
+  ajax_prev: 43%
   client: Pass
   client_trend: stable
   client_prev: Pass
@@ -647,13 +647,13 @@ details:
   ajax: Fail
   ajax_trend: stable
   ajax_prev: Fail
-  client: 71%
+  client: Pass
   client_trend: up
-  client_prev: Fail
+  client_prev: 71%
 tests: 59
-passes: 46
+passes: 47
 standardPasses: 21
 ajaxPasses: 29
-clientPasses: 46
-fails: 13
-score: 78%
+clientPasses: 47
+fails: 12
+score: 80%
