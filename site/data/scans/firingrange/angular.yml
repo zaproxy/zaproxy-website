@@ -81,11 +81,6 @@ details:
   trend: stable
   prev: Pass
 - path: /angular_cookie_parse/1.6.0
-  rule: 200021
-  score: 14%
-  trend: up
-  prev: Fail
-- path: /angular_cookie_parse/1.6.0
   rule: 210017
   score: Pass
   trend: stable
@@ -98,18 +93,28 @@ details:
 - path: /angular_form_parse/1.6.0
   rule: 200021
   score: 29%
-  trend: down
-  prev: 43%
+  trend: stable
+  prev: 29%
 - path: /angular_form_parse/1.6.0
   rule: 220004
   score: Pass
   trend: stable
   prev: Pass
 - path: /angular_post_message_parse/1.6.0
+  rule: 200021
+  score: 14%
+  trend: up
+  prev: Fail
+- path: /angular_post_message_parse/1.6.0
   rule: 220004
   score: Pass
   trend: stable
   prev: Pass
+- path: /angular_storage_parse/1.6.0
+  rule: 200021
+  score: 14%
+  trend: up
+  prev: Fail
 - path: /angular_storage_parse/1.6.0
   rule: 220004
   score: Pass
