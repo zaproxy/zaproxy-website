@@ -76,7 +76,7 @@
 
 
 .site-header nav a {
-  color: var(--blue-dark);
+  color: var(--heading);
   font-weight: bold;
   text-decoration: none;
   transition: all 100ms ease;
@@ -118,7 +118,7 @@
 }
 
 .site-header .sub-menu {
-  background: #fff;
+  background: var(--bg-elevated);
   border-radius: 4px;
   padding: 0 16px 16px 16px;
   position: absolute;
@@ -127,7 +127,7 @@
   left: -8px;
   opacity: 0;;
   font-weight: normal;
-  border: solid 2px rgba(255, 255, 255, 0.5);
+  border: solid 2px var(--blue-border);
   background-clip: padding-box; 
   font-size: 0.9em;
   transition: all 40ms cubic-bezier(0.42, 0, 1, 1);
@@ -188,7 +188,6 @@ input {
   #primary-menu{
     -webkit-transform: none;
     transform: none;
-    background: red;
     width: 100%;
     position: absolute;
     display: block;
@@ -199,7 +198,7 @@ input {
     font-size: 2em;
     margin: 0px;
     width: 100%;
-    background: rgba(255,255,255,0.9);
+    background: var(--menu-bg);
     z-index: 10;
     transform-origin: 0% 0%;
     transform: translate(-120%, 0%);
@@ -248,3 +247,95 @@ input {
 }
 
 
+
+// Theme toggle
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 44px;
+  margin: 4px 8px 0 0;
+  padding: 0;
+  background: none;
+  color: var(--heading);
+  cursor: pointer;
+
+  svg {
+    display: none;
+  }
+
+  &[data-theme-mode="system"] .icon-system,
+  &[data-theme-mode="light"] .icon-light,
+  &[data-theme-mode="dark"] .icon-dark {
+    display: block;
+  }
+
+  &:hover {
+    color: var(--orange);
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .theme-toggle {
+    // Sit left of the hamburger button (absolute, right: 24px, 45px wide)
+    margin-right: 70px;
+  }
+}
+
+// Dark-mode asset tweaks
+:root[data-theme="dark"] {
+  .logo img {
+    content: url("/img/zap-by-checkmarx-dark.svg");
+  }
+  #search-menu .toggler img,
+  .hamburger-icon svg {
+    filter: invert(1);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    .logo img {
+      content: url("/img/zap-by-checkmarx-dark.svg");
+    }
+    #search-menu .toggler img,
+    .hamburger-icon svg {
+      filter: invert(1);
+    }
+  }
+}
+
+// Visible keyboard focus
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 2px;
+}
+
+// Hamburger checkbox is invisible; show focus on its icon instead
+.hamburger-click:focus-visible ~ #primary-menu {
+  outline: 3px solid var(--orange);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *:before, *:after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

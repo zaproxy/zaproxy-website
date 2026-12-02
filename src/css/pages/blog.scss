@@ -50,7 +50,7 @@ main {
 }
 .post-content {
     img:not(.supporter-logo) {
-        box-shadow: 0px 1px 3px #aaa;
+        box-shadow: 0px 1px 3px var(--shadow);
     }
 }
 

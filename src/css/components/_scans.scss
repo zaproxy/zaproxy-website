@@ -5,11 +5,11 @@
 }
 
 .scan-result-pass {
-  color: green;
+  color: var(--pass);
 }
 
 .scan-result-fail {
-  color: red;
+  color: var(--fail);
 }
 
 .scan-result-na {

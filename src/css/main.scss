@@ -1,5 +1,37 @@
 @use "sass:meta";
+// Theme tokens. Light is the default; dark applies when the user picks it
+// (data-theme="dark") or, with no explicit choice, when the OS prefers it.
+@mixin dark-tokens {
+  color-scheme: dark;
+  --bg: #121821;
+  --bg-elevated: #1b2430;
+  --menu-bg: rgba(18, 24, 33, 0.97);
+  --text: #d9e0e8;
+  --grey-medium: #d9e0e8;
+  --grey-light: #252e3a;
+  --heading: #8ab8ff;
+  --blue: #6aa2ff;
+  --blue-medium: #8da9c6;
+  --blue--lightest: #1a2330;
+  --blue-border: #2d3b4e;
+  --blue-grey: #9bb0c3;
+  --footer-bg: #0c3a66;
+  --input-bg: #1b2430;
+  --input-border: #4a5a6e;
+  --shadow: rgba(0, 0, 0, 0.6);
+  --alert-bg: rgba(255, 255, 255, 0.06);
+  --mark-bg: #5c5200;
+  --pass: #5fd068;
+  --fail: #ff6b6b;
+  --alert-caution: #ff7b87;
+  --alert-important: #b794f6;
+  --alert-note: #6aa2ff;
+  --alert-tip: #3cc7cf;
+  --alert-warning: #f0a93c;
+}
+
 :root {
+  color-scheme: light;
   --blue: #4389FF;
   --blue-dark: #00549E;
   --blue-medium: #618aae;
@@ -20,9 +52,35 @@
   
   --footer-height: 120px;
 
+  --bg: #fff;
+  --bg-elevated: #fff;
+  --menu-bg: rgba(255, 255, 255, 0.9);
+  --text: #444;
+  --heading: var(--blue-dark);
+  --footer-bg: var(--blue-dark);
+  --input-bg: #fff;
+  --input-border: #ccc;
+  --shadow: #aaa;
+  --alert-bg: rgba(0, 0, 0, 0.05);
+  --mark-bg: #fff9b0;
+  --pass: green;
+  --fail: red;
+  --alert-caution: #e64553;
+  --alert-important: #7D4DDA;
+  --alert-note: #096ae1;
+  --alert-tip: #179299;
+  --alert-warning: #df8e1d;
 }
 
+:root[data-theme="dark"] {
+  @include dark-tokens;
+}
 
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    @include dark-tokens;
+  }
+}
 
 @include meta.load-css('reset');
 @include meta.load-css('components/button');
