@@ -290,8 +290,10 @@ input {
 
 @media screen and (max-width: 1000px) {
   .theme-toggle {
-    // Sit left of the hamburger button (absolute, right: 24px, 45px wide)
-    margin-right: 70px;
+    // Keep the hamburger icon at the right edge, under its absolutely
+    // positioned checkbox (right: 24px, 45px wide); sit left of it.
+    order: -1;
+    margin-right: 28px;
   }
 }
 
