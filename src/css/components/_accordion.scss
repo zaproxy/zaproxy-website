@@ -19,7 +19,7 @@
 }
 
 .accordion__item__arrow {
-  background: var(--blue-dark);
+  background: var(--accordion-arrow-bg, var(--blue-dark));
   width: 22px;
   height: 22px;
   border-radius: 50%;

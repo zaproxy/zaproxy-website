@@ -339,3 +339,14 @@ summary:focus-visible,
     animation-duration: 0.01ms !important;
   }
 }
+
+// Header social icons: dark fills are invisible on the dark page
+:root[data-theme="dark"] .header-social svg path {
+  fill: var(--heading);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .header-social svg path {
+    fill: var(--heading);
+  }
+}

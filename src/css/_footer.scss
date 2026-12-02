@@ -53,3 +53,8 @@
     font-size: 0.85em;
   }
 }
+
+// Footer icons sit on white circles; no list bullet
+.footer-social li::before {
+  display: none;
+}

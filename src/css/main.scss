@@ -23,6 +23,10 @@
   --mark-bg: #5c5200;
   --pass: #5fd068;
   --fail: #ff6b6b;
+  --divider: var(--blue-border);
+  --accordion-arrow-bg: var(--button-blue-bg);
+  --button-blue-bg: #1d5bd6;
+  --button-orange-text: #121821;
   --alert-caution: #ff7b87;
   --alert-important: #b794f6;
   --alert-note: #6aa2ff;
@@ -65,6 +69,9 @@
   --mark-bg: #fff9b0;
   --pass: green;
   --fail: red;
+  --divider: var(--blue-light);
+  --button-blue-bg: var(--blue);
+  --button-orange-text: #fff;
   --alert-caution: #e64553;
   --alert-important: #7D4DDA;
   --alert-note: #096ae1;
