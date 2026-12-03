@@ -1,10 +1,10 @@
 {
-  "title": "News Pings by ZAP Run Type in October 2026",
-  "description": "The number of News pings from ZAP by run type in October 2026",
+  "title": "News Pings by ZAP Run Type in November 2026",
+  "description": "The number of News pings from ZAP by run type in November 2026",
   "data": [
     ["ZAPtype", "Count"],
-    ["cmdline", 8099984],
-    ["daemon", 5445450],
-    ["desktop", 511042]
+    ["cmdline", 7272927],
+    ["daemon", 4983154],
+    ["desktop", 522340]
   ]
 }

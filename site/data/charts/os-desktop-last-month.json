@@ -1,13 +1,13 @@
 {
-  "title": "Desktop News Pings by OS in October 2026",
-  "description": "The number of News pings from ZAP Desktops by OS in October 2026",
+  "title": "Desktop News Pings by OS in November 2026",
+  "description": "The number of News pings from ZAP Desktops by OS in November 2026",
   "data": [
     ["OS", "Count"],
-    ["Windows", 311145],
-    ["Kali", 93903],
-    ["Linux", 66285],
-    ["MacOS", 37487],
-    ["Unknown", 1922],
-    ["BackBox", 300]
+    ["Windows", 334269],
+    ["Kali", 87034],
+    ["Linux", 64032],
+    ["MacOS", 35306],
+    ["Unknown", 1354],
+    ["BackBox", 345]
   ]
 }
