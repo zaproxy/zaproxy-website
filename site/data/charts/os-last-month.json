@@ -1,13 +1,13 @@
 {
-  "title": "News Pings by OS in October 2026",
-  "description": "The number of News pings from ZAP by OS in October 2026",
+  "title": "News Pings by OS in November 2026",
+  "description": "The number of News pings from ZAP by OS in November 2026",
   "data": [
     ["OS", "Count"],
-    ["Linux", 13253091],
-    ["Windows", 417851],
-    ["Kali", 320119],
-    ["MacOS", 63189],
-    ["Unknown", 1922],
-    ["BackBox", 304]
+    ["Linux", 11903583],
+    ["Windows", 460607],
+    ["Kali", 345682],
+    ["MacOS", 66793],
+    ["Unknown", 1354],
+    ["BackBox", 402]
   ]
 }
