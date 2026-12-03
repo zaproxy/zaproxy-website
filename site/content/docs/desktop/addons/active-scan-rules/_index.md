@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: ascanrules
-    version: 84.0.0
+    version: 85.0.0
 ---
 
 # Active Scan Rules

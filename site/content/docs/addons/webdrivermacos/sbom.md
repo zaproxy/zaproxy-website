@@ -8,10 +8,10 @@ aliases:
 cascade:
   addon:
     id: webdrivermacos
-    version: '236'
+    version: '237'
 sbom:
   format: CycloneDX
-  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/webdrivermacos-v236/bom.json
+  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/webdrivermacos-v237/bom.json
   components:
   - name: apiguardian-api
     version: 1.1.2
@@ -38,10 +38,10 @@ sbom:
     version: 7.5.0
     licenses: (Apache-2.0 OR EPL-2.0)
   - name: byte-buddy
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: byte-buddy-agent
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: caffeine
     version: 3.0.5
@@ -221,14 +221,11 @@ sbom:
     version: 1.18.48
     licenses: MIT
   - name: mockito-core
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: mockito-junit-jupiter
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
-  - name: objenesis
-    version: '3.3'
-    licenses: Apache-2.0
   - name: opentest4j
     version: 1.3.0
     licenses: Apache-2.0

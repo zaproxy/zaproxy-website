@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: pscanrules
-    version: 79.0.0
+    version: 80.0.0
 ---
 
 # Passive Scan Rules
@@ -227,6 +227,14 @@ Alert ID: [10098](/docs/alerts/10098/).
 ## CSP (Content Security Policy) {#id-10055}
 
 The Content Security Policy (CSP) passive scan rule parses and analyzes CSP headers and META definitions for potential misconfiguration or weakness. This rule leverages HtmlUnit's [htmlunit-csp](https://github.com/HtmlUnit/htmlunit-csp) library to perform it's parsing and assessment of CSPs.
+
+
+At a Low threshold it also reports (as informational) a policy which allows WebAssembly compilation via `'wasm-unsafe-eval'` without allowing `'unsafe-eval'`.
+
+
+Browsers handle commas in the content of a CSP META definition differently:
+Chromium based browsers (and, it is believed, Safari) split it on commas into separate policies, while Firefox treats it as a single policy.
+The rule follows the Chromium behavior, analyzing each comma separated member as a policy of its own, and notes in the alerts' other info when a META definition contained commas.
 
 
 If a response has multiple Content-Security-Policy headers or CSP META definitions, they are analyzed together using browser-style intersection: a resource is allowed only if every policy allows it.
