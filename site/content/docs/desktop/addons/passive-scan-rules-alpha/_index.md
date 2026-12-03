@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: pscanrulesAlpha
-    version: 49.0.0
+    version: 50.0.0
 ---
 
 # Passive Scan Rules - Alpha
@@ -76,7 +76,7 @@ Alert ID: [90005](/docs/alerts/90005/).
 A Full Path Disclosure vulnerability is where the path to the root of the application providing valuable information for attackers.
 Examples of Full Path Disclosure Vulnerabilities are : /home/omg/htdocs/file/ or C:\\Users\\username\\server\\
 
-The attacker could use this path to steal credentials or other private information. For more information visit : [OWASP article.](https://owasp.org/www-community/attacks/Full_Path_Disclosure)
+The attacker could use this path to steal credentials or other private information. For more information visit : [OWASP article.](https://community.owasp.org/attacks/Full_Path_Disclosure)
 
 Latest code:
 [FullPathDisclosureScanRule.java](https://github.com/zaproxy/zap-extensions/blob/main/addOns/pscanrulesAlpha/src/main/java/org/zaproxy/zap/extension/pscanrulesAlpha/FullPathDisclosureScanRule.java)

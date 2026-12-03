@@ -8,10 +8,10 @@ aliases:
 cascade:
   addon:
     id: pscanrules
-    version: '79'
+    version: '80'
 sbom:
   format: CycloneDX
-  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/pscanrules-v79/bom.json
+  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/pscanrules-v80/bom.json
   components:
   - name: ST4
     version: 4.3.4
@@ -65,10 +65,10 @@ sbom:
     version: 1.24.0
     licenses: Apache-2.0
   - name: byte-buddy
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: byte-buddy-agent
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: caffeine
     version: 3.0.5
@@ -77,7 +77,7 @@ sbom:
     version: 3.43.0
     licenses: MIT
   - name: commonlib
-    version: 1.45.0
+    version: 1.46.0
     licenses: ''
   - name: commons-beanutils
     version: 1.11.0
@@ -182,7 +182,7 @@ sbom:
     version: 2.7.4
     licenses: HSQLDB License, a BSD open source license
   - name: htmlunit-csp
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: httpclient5
     version: 5.6.4
@@ -256,6 +256,9 @@ sbom:
   - name: jspecify
     version: 1.0.0
     licenses: Apache-2.0
+  - name: jspecify
+    version: 1.0.1
+    licenses: Apache-2.0
   - name: jsr305
     version: 3.0.2
     licenses: Apache-2.0
@@ -305,10 +308,10 @@ sbom:
     version: 1.18.48
     licenses: MIT
   - name: mockito-core
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: mockito-junit-jupiter
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: nanohttpd
     version: 2.3.1
@@ -361,9 +364,6 @@ sbom:
   - name: network
     version: 0.34.0
     licenses: ''
-  - name: objenesis
-    version: '3.3'
-    licenses: Apache-2.0
   - name: opentest4j
     version: 1.3.0
     licenses: Apache-2.0
@@ -401,7 +401,7 @@ sbom:
     version: 3.25.5
     licenses: BSD-3-Clause
   - name: re2j
-    version: '1.8'
+    version: '1.9'
     licenses: Go License
   - name: rsyntaxtextarea
     version: 3.6.0

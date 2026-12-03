@@ -6,13 +6,23 @@ weight: 1
 cascade:
   addon:
     id: pscanrules
-    version: '79'
+    version: '80'
 ---
 
 # Changelog
 All notable changes to this add-on will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## [80] - 2026-12-02
+### Changed
+- The Content Security Policy scan rule now:
+    - also reports a missing or wildcard `base-uri` directive.
+    - accepts commas in `meta` policies, treating each as a separate policy (as Chromium based browsers do, Firefox treats the content as a single policy) and notes this in the alerts.
+    - reports, at Low threshold, `script-src` policies which include `'wasm-unsafe-eval'` (informational).
+- The User Controlled Open Redirect scan rule now detects redirects with all redirection status codes (e.g. 303, 307, 308), not just 301 and 302.
+- Update dependencies.
+- Updated alert reference links aligning with recent OWASP website changes.
 
 ## [79] - 2026-11-18
 ### Added
@@ -740,6 +750,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 
 
+[80]: https://github.com/zaproxy/zap-extensions/releases/pscanrules-v80
 [79]: https://github.com/zaproxy/zap-extensions/releases/pscanrules-v79
 [78]: https://github.com/zaproxy/zap-extensions/releases/pscanrules-v78
 [77]: https://github.com/zaproxy/zap-extensions/releases/pscanrules-v77

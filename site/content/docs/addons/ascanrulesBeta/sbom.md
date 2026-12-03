@@ -8,10 +8,10 @@ aliases:
 cascade:
   addon:
     id: ascanrulesBeta
-    version: '67'
+    version: '68'
 sbom:
   format: CycloneDX
-  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/ascanrulesBeta-v67/bom.json
+  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/ascanrulesBeta-v68/bom.json
   components:
   - name: apiguardian-api
     version: 1.1.2
@@ -35,28 +35,28 @@ sbom:
     version: '1.9'
     licenses: Apache-2.0
   - name: bcmail-jdk18on
-    version: '1.86'
+    version: '1.87'
     licenses: Bouncy Castle Licence
   - name: bcpkix-jdk18on
-    version: '1.86'
+    version: '1.87'
     licenses: Bouncy Castle Licence
   - name: bcprov-jdk18on
-    version: '1.86'
+    version: '1.87'
     licenses: Bouncy Castle Licence
   - name: bcutil-jdk18on
-    version: '1.86'
+    version: '1.87'
     licenses: Bouncy Castle Licence
   - name: biz.aQute.bnd.annotation
-    version: 7.4.0
+    version: 7.5.0
     licenses: (Apache-2.0 OR EPL-2.0)
   - name: brotli4j
-    version: 1.23.0
+    version: 1.24.0
     licenses: Apache-2.0
   - name: byte-buddy
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: byte-buddy-agent
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: caffeine
     version: 3.0.5
@@ -65,10 +65,10 @@ sbom:
     version: 3.43.0
     licenses: MIT
   - name: collections
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: commonlib
-    version: 1.45.0
+    version: 1.46.0
     licenses: ''
   - name: commons-beanutils
     version: 1.11.0
@@ -170,10 +170,10 @@ sbom:
     version: '3.7'
     licenses: Apache-2.0
   - name: flyway-core
-    version: 13.9.0
+    version: 13.13.0
     licenses: Apache-2.0
   - name: flyway-database-hsqldb
-    version: 13.9.0
+    version: 13.13.0
     licenses: Apache-2.0
   - name: glassfish-corba-omgapi
     version: 4.2.2
@@ -215,37 +215,37 @@ sbom:
     version: 3.0-24-g34c2ce5
     licenses: Apache-2.0
   - name: icu4j
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: Unicode/ICU License
   - name: j2objc-annotations
     version: 3.0.0
     licenses: Apache-2.0
   - name: jackson-annotations
-    version: '2.22'
+    version: '2.23'
     licenses: Apache-2.0
   - name: jackson-bom
-    version: 2.22.3
+    version: 2.23.0
     licenses: Apache-2.0
   - name: jackson-core
-    version: 2.22.3
+    version: 2.23.0
     licenses: Apache-2.0
   - name: jackson-core-asl
     version: 1.9.13
     licenses: Apache-2.0
   - name: jackson-databind
-    version: 2.22.3
+    version: 2.23.0
     licenses: Apache-2.0
   - name: jackson-dataformat-xml
-    version: 2.22.3
+    version: 2.23.0
     licenses: Apache-2.0
   - name: jackson-dataformat-yaml
-    version: 2.22.3
+    version: 2.23.0
     licenses: Apache-2.0
   - name: jackson-datatype-jdk8
-    version: 2.22.3
+    version: 2.23.0
     licenses: Apache-2.0
   - name: jackson-datatype-jsr310
-    version: 2.22.3
+    version: 2.23.0
     licenses: Apache-2.0
   - name: java-diff-utils
     version: '4.12'
@@ -275,25 +275,25 @@ sbom:
     version: 0.9.2
     licenses: LGPL-2.1-only, EPL-1.0
   - name: jniutils
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: js
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0, MIT
   - name: js-community
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: MIT, UPL-1.0
   - name: js-language
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0, MIT
   - name: js-scriptengine
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: json-lib
     version: '2.4'
     licenses: Apache-2.0
   - name: jsoup
-    version: 1.23.2
+    version: 1.24.1
     licenses: MIT
   - name: jspecify
     version: 1.0.0
@@ -347,10 +347,10 @@ sbom:
     version: 1.18.48
     licenses: MIT
   - name: mockito-core
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: mockito-junit-jupiter
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: nanohttpd
     version: 2.3.1
@@ -362,19 +362,19 @@ sbom:
     version: 2.3.1
     licenses: BSD-3-Clause
   - name: native-linux-x86_64
-    version: 1.23.0
+    version: 1.24.0
     licenses: Apache-2.0
   - name: native-osx-aarch64
-    version: 1.23.0
+    version: 1.24.0
     licenses: Apache-2.0
   - name: native-osx-x86_64
-    version: 1.23.0
+    version: 1.24.0
     licenses: Apache-2.0
   - name: native-windows-x86_64
-    version: 1.23.0
+    version: 1.24.0
     licenses: Apache-2.0
   - name: nativeimage
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: netty-buffer
     version: 4.1.134.Final
@@ -404,14 +404,11 @@ sbom:
     version: 4.1.134.Final
     licenses: Apache-2.0
   - name: network
-    version: 0.30.0
+    version: 0.34.0
     licenses: ''
   - name: oast
     version: 0.27.0
     licenses: ''
-  - name: objenesis
-    version: '3.3'
-    licenses: Apache-2.0
   - name: opentest4j
     version: 1.3.0
     licenses: Apache-2.0
@@ -443,19 +440,19 @@ sbom:
     version: 4.0.1
     licenses: MIT
   - name: polyglot
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: protobuf-java
     version: 3.25.5
     licenses: BSD-3-Clause
   - name: regex
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: rsyntaxtextarea
     version: 3.6.0
     licenses: BSD-3-Clause
   - name: service
-    version: 1.23.0
+    version: 1.24.0
     licenses: Apache-2.0
   - name: slf4j-api
     version: 1.7.36
@@ -470,10 +467,10 @@ sbom:
     version: 4.8.6
     licenses: LGPL-2.1-only
   - name: sqlite-jdbc
-    version: 3.53.4.0
+    version: 3.54.1.0
     licenses: Apache-2.0
   - name: stax2-api
-    version: 4.3.0
+    version: 4.3.1
     licenses: BSD-2-Clause
   - name: swingx-all
     version: 1.6.5-1
@@ -485,25 +482,25 @@ sbom:
     version: unspecified
     licenses: ''
   - name: truffle-api
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: truffle-compiler
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: truffle-runtime
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: woodstox-core
-    version: 7.2.0
+    version: 7.3.0
     licenses: Apache-2.0
   - name: word
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: xom
     version: 1.3.9
     licenses: The GNU Lesser General Public License, Version 2.1
   - name: xz
-    version: 25.4.4.1.1
+    version: 25.6.5.1
     licenses: UPL-1.0
   - name: zap
     version: 2.17.0
