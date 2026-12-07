@@ -18,9 +18,13 @@ maint_column_1:
         - Maintained by the ZAP Team
 maint_column_2:
   - items:
+    - title: Microsoft Store
+      info:
+        - On Windows systems you can install ZAP from the [Microsoft Store](https://apps.microsoft.com/detail/xpdl4vt8kk553t).
+        - Maintained by the ZAP Team
     - title: Windows Package Manager
       info:
-        - On Windows systems you can use [Windows Package Manager](https://learn.microsoft.com/en-us/windows/package-manager/).
+        - On Windows systems you can also use [Windows Package Manager](https://learn.microsoft.com/en-us/windows/package-manager/).
         - "To install: `winget install --id=ZAP.ZAP  -e `"
         - Updated by the ZAP Team
     - title: Homebrew Cask
