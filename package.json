@@ -23,11 +23,11 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@babel/core": "^7.29.13",
+    "@babel/core": "^7.29.17",
     "@babel/plugin-proposal-object-rest-spread": "^7.20.7",
     "@babel/plugin-syntax-object-rest-spread": "^7.8.3",
-    "@babel/preset-env": "^7.29.14",
-    "@babel/register": "^7.29.13",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/register": "^7.29.17",
     "assets-webpack-plugin": "^7.1.1",
     "babel-loader": "^10.1.1",
     "badger-accordion": "^1.2.4",
@@ -41,7 +41,7 @@
     "exports-loader": "^5.0.0",
     "fancy-log": "^2.0.0",
     "file-loader": "^6.2.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "hugo-bin": "^0.142.0",
     "imports-loader": "^5.0.0",
     "mini-css-extract-plugin": "^2.10.2",
@@ -67,6 +67,6 @@
     "natives": "1.1.6"
   },
   "dependencies": {
-    "postcss": "^8.5.33"
+    "postcss": "^8.5.34"
   }
 }
