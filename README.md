@@ -48,6 +48,19 @@ cd ../zaproxy-website-builds
 git push origin staging
 ```
 
+### Markdown editions
+
+`npm run build` and `npm run build:preview` generate Markdown from Hugo's rendered HTML before running Pagefind. Start at `dist/llms.txt` (`/llms.txt` on the site); it links to the full inventory under `/llms-index/`. A page such as `/docs/desktop/` is published as `/docs/desktop.md`, and the home page as `/index.md`. Links and images resolve against the original HTML URL on `https://www.zaproxy.org`, so links in articles still point to HTML pages and their fragments.
+
+Use `npm run build:markdown` to regenerate the editions from an already built `dist/`, and `npm run test:markdown` to check that output. The generator reports its coverage from `dist/sitemap.xml`. Redirects, search and error pages, client-rendered charts, and unsupported layouts (most taxonomy pages) are skipped. The separately deployed `/docs/api/` is out of scope. Complex tables that cannot be represented in GFM are kept as HTML within the Markdown.
+
+After deployment, fetch a published edition and check that the body is raw Markdown, not an HTML page. From the matching local build:
+
+```sh
+curl -fsS -D /tmp/zap-markdown.headers https://www.zaproxy.org/getting-started.md -o /tmp/zap-getting-started.md
+cmp dist/getting-started.md /tmp/zap-getting-started.md
+```
+
 ## Hugo
 *Generically speaking, the term post & page can be used interchangeably, the exception is when content types are defined (`type: post`)*
 
