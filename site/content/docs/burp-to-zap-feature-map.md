@@ -19,6 +19,8 @@ in some cases Burp may provide more options but in other cases ZAP may exceed Bu
 
 An ongoing series of blog posts show how to use ZAP to solve some of the [PortSwigger labs](/tags/portswigger-lab/).
 
+For readers who want a practical introduction to the Burp features referenced in this map, see this independent [Burp Suite web application testing guide](https://en.hackita.it/articoli/burp-suite/), covering Proxy, Repeater, Intruder, Scanner, and extensions. It is an external community resource, not an official ZAP or PortSwigger publication.
+
 ### Feature Map
 
 A mapping from Burp features to their ZAP equivalents.
