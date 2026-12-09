@@ -1,5 +1,5 @@
 .blog-post-preview {
-    border-bottom: solid 1px var(--blue-light);
+    border-bottom: solid 1px var(--divider);
 }
 
 .post-meta {
@@ -50,7 +50,7 @@ main {
 }
 .post-content {
     img:not(.supporter-logo) {
-        box-shadow: 0px 1px 3px #aaa;
+        box-shadow: 0px 1px 3px var(--shadow);
     }
 }
 

@@ -1,7 +1,8 @@
 
 
 body {
-  color: var(--grey-medium);
+  background: var(--bg);
+  color: var(--text);
   font-family: 'Didact Gothic', sans-serif;
   font-family: 'Arimo', sans-serif;
   font-family: 'Open Sans', sans-serif;
@@ -39,19 +40,19 @@ h2, .as-h2 {
 h3, .as-h3 {
   font-size: 2.1rem;
   margin-bottom: 30px;
-  color: var(--blue-dark);
+  color: var(--heading);
 }
 
 h4, .as-h4 {
   font-size: 1.8333rem;
   margin-bottom: 30px;
-  color: var(--blue-dark);
+  color: var(--heading);
 }
 
 h5, .as-h5 {
   font-size: 1.5333rem;
   margin-bottom: 30px;
-  color: var(--blue-dark);
+  color: var(--heading);
 
 }
 
@@ -71,7 +72,7 @@ p.small, .small-text {
 }
 
 .text--blue-dark {
-  color: var(--blue-dark);
+  color: var(--heading);
 }
 
 .text--blue-light {
@@ -103,7 +104,7 @@ li {
 ul {
   li::before {
     content: "\2022"; 
-    color: var(--blue-dark);
+    color: var(--heading);
     font-weight: bold; 
     display: inline-block; 
     width: 1em; 
@@ -128,7 +129,8 @@ nav li::before  {
 }
 
 pre {
-  background: #eee;
+  background: var(--grey-light);
+  color: var(--text);
   padding:20px;
   overflow: scroll;
 }

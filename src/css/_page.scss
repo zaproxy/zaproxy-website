@@ -18,7 +18,7 @@ a {
   list-style-type: disc;
   padding-left: 1em;
   font-size: 1.185rem;
-  color: #2A303A;
+  color: var(--text);
 }
 
 .bullet-list li {
@@ -39,7 +39,7 @@ table {
   border-collapse: collapse;
 
   &.bordered {
-    border: solid 2px #eee;
+    border: solid 2px var(--grey-light);
 
     td, th {
       padding: 4px 8px;
@@ -106,7 +106,7 @@ article {
 
 .guide-content {
   border-radius: var(--radius);
-  border: solid 4px #eee;
+  border: solid 4px var(--grey-light);
   padding-top: Min(1vh, 15px);
   padding-right: Min(5vw, 30px);
   padding-bottom: Min(1vh, 30px);
@@ -127,22 +127,22 @@ article {
 
 // Alert colors
 $alert-colors: (
-  caution:    #e64553,
-  important:  #7D4DDA,
-  note:       #096ae1,
-  tip:        #179299,
-  warning:    #df8e1d
+  caution:    var(--alert-caution),
+  important:  var(--alert-important),
+  note:       var(--alert-note),
+  tip:        var(--alert-tip),
+  warning:    var(--alert-warning)
 );
 
 // Base alert styles
 .alert {
   margin: 1rem 0;
   border-radius: 4px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 1px 3px var(--shadow);
   border-left-width: 4px;
   border-left-style: solid;
   padding: 0.8rem 1rem;
-  background: rgba(0, 0, 0, 0.05);
+  background: var(--alert-bg);
   font-size: 1rem;
 
   p {

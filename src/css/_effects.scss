@@ -1,3 +1,23 @@
 .br-def {
     border-radius: var(--radius);
 }
+
+.callout-lavender {
+  background-color: #F8F2FF;
+  border-left: 4px solid #E7D3FF;
+  color: #2A303A;
+}
+
+:root[data-theme="dark"] .callout-lavender {
+  background-color: #2a2140;
+  border-left-color: #6b4fa8;
+  color: var(--text);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .callout-lavender {
+    background-color: #2a2140;
+    border-left-color: #6b4fa8;
+    color: var(--text);
+  }
+}
