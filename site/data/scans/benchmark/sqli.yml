@@ -598,14 +598,14 @@ details:
   result: Pass
 - path: /sqli-01/BenchmarkTest00603
   vulnerable: true
-  reported: true
+  reported: false
   rule: 40018
-  result: Pass
+  result: FAIL
 - path: /sqli-01/BenchmarkTest00604
   vulnerable: true
-  reported: true
+  reported: false
   rule: 40018
-  result: Pass
+  result: FAIL
 - path: /sqli-01/BenchmarkTest00605
   vulnerable: false
   reported: false
@@ -2373,9 +2373,9 @@ details:
   result: Pass
 - path: /sqli-05/BenchmarkTest02366
   vulnerable: false
-  reported: false
+  reported: true
   rule: 40018
-  result: Pass
+  result: FAIL
 - path: /sqli-05/BenchmarkTest02367
   vulnerable: false
   reported: false
@@ -2398,9 +2398,9 @@ details:
   result: Pass
 - path: /sqli-05/BenchmarkTest02450
   vulnerable: false
-  reported: true
+  reported: false
   rule: 40018
-  result: FAIL
+  result: Pass
 - path: /sqli-05/BenchmarkTest02451
   vulnerable: true
   reported: true
@@ -2513,9 +2513,9 @@ details:
   result: Pass
 - path: /sqli-05/BenchmarkTest02544
   vulnerable: false
-  reported: false
+  reported: true
   rule: 40018
-  result: Pass
+  result: FAIL
 - path: /sqli-05/BenchmarkTest02545
   vulnerable: true
   reported: true
@@ -2753,15 +2753,15 @@ details:
   result: Pass
 - path: /sqli-06/BenchmarkTest02739
   vulnerable: false
-  reported: true
+  reported: false
   rule: 40018
-  result: FAIL
+  result: Pass
 - path: /sqli-06/BenchmarkTest02740
   vulnerable: false
   reported: false
   rule: 40018
   result: Pass
 tests: 552
-passes: 436
-fails: 116
+passes: 434
+fails: 118
 score: 79%
