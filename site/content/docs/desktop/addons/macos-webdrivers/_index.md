@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: webdrivermacos
-    version: 237.0.0
+    version: 238.0.0
 ---
 
 # macOS WebDrivers
@@ -14,7 +14,7 @@ cascade:
 
 The macOS WebDrivers add-on provides WebDrivers for the following browsers:
 
-* Chrome - ChromeDriver 158.0.8127.107
+* Chrome - ChromeDriver 159.0.8154.59
 * Firefox - geckodriver 0.37.1
 
 ## See also
