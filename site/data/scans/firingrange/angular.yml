@@ -42,8 +42,8 @@ details:
   prev: Pass
 - path: /angular_body_alt_symbols_raw/1.6.0
   rule: 200021
-  score: Pass
-  trend: stable
+  score: 86%
+  trend: down
   prev: Pass
 - path: /angular_body_attribute_ng/1.4.0
   rule: 200021
@@ -52,9 +52,9 @@ details:
   prev: Pass
 - path: /angular_body_attribute_non_ng/1.4.0
   rule: 200021
-  score: 83%
-  trend: down
-  prev: Pass
+  score: Pass
+  trend: up
+  prev: 83%
 - path: /angular_body_attribute_non_ng_raw/1.4.0
   rule: 200021
   score: Pass
@@ -81,6 +81,11 @@ details:
   trend: stable
   prev: Pass
 - path: /angular_cookie_parse/1.6.0
+  rule: 200021
+  score: 14%
+  trend: up
+  prev: Fail
+- path: /angular_cookie_parse/1.6.0
   rule: 210017
   score: Pass
   trend: stable
@@ -92,14 +97,19 @@ details:
   prev: Pass
 - path: /angular_form_parse/1.6.0
   rule: 200021
-  score: 17%
-  trend: down
-  prev: 29%
+  score: 29%
+  trend: up
+  prev: 17%
 - path: /angular_form_parse/1.6.0
   rule: 220004
   score: Pass
   trend: stable
   prev: Pass
+- path: /angular_post_message_parse/1.6.0
+  rule: 200021
+  score: 14%
+  trend: up
+  prev: Fail
 - path: /angular_post_message_parse/1.6.0
   rule: 220004
   score: Pass
@@ -107,9 +117,9 @@ details:
   prev: Pass
 - path: /angular_storage_parse/1.6.0
   rule: 200021
-  score: 17%
+  score: 14%
   trend: stable
-  prev: 14%
+  prev: 17%
 - path: /angular_storage_parse/1.6.0
   rule: 220004
   score: Pass

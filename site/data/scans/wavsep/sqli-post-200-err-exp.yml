@@ -5,7 +5,7 @@ details:
   rule: 40018
   score: Pass
   trend: up
-  prev: 86%
+  prev: 83%
 tests: 1
 passes: 1
 fails: 0
