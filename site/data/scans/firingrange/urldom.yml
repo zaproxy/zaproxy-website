@@ -58,8 +58,8 @@ details:
   prev: Pass
 - path: /location/hash/input.formaction
   rule: 210000
-  score: Pass
-  trend: stable
+  score: 71%
+  trend: down
   prev: Pass
 - path: /location/hash/input.formaction
   rule: 220010

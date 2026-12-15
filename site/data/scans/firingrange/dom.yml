@@ -169,8 +169,8 @@ details:
 - path: /toxicdom/external/localStorage/function/eval
   rule: 210001
   score: Pass
-  trend: up
-  prev: 86%
+  trend: stable
+  prev: Pass
 - path: /toxicdom/external/localStorage/function/eval
   rule: 220003
   score: Pass
@@ -323,9 +323,9 @@ details:
   prev: Pass
 - path: /toxicdom/sessionStorage/function/innerHtml
   rule: 210000
-  score: 83%
-  trend: down
-  prev: Pass
+  score: Pass
+  trend: up
+  prev: 83%
 - path: /toxicdom/sessionStorage/function/innerHtml
   rule: 220000
   score: Pass
@@ -364,8 +364,8 @@ details:
 - path: /toxicdom/window/name/innerHtml
   rule: 210000
   score: Pass
-  trend: up
-  prev: 86%
+  trend: stable
+  prev: Pass
 - path: /toxicdom/window/name/innerHtml
   rule: 210017
   score: Pass
