@@ -62,7 +62,7 @@ https://gohugo.io/getting-started/directory-structure/
 |  |  |--_default      // This is where the default layouts live
 |  |  |--partials      // This is where includes live
 |  |  |--index.html    // The index page
-|  |--static           // Files in here ends up in the public folder
+|  |--static           // Files in here end up in the public folder
 |--src                 // Files that will pass through the asset pipeline
 |  |--css              // Webpack will bundle imported css separately
 |  |--index.js         // index.js is the webpack entry for your css & js assets
