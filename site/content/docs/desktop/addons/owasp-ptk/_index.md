@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: ptk
-    version: 0.11.0
+    version: 0.12.0
 ---
 
 # OWASP PTK
@@ -46,6 +46,16 @@ the [recommended rule set](/docs/desktop/addons/owasp-ptk/ptk-options/#userecomm
 {#tool_ptk_active_default}
 
 These tags make it easy to filter for the alerts that PTK raises by default, as opposed to those only raised when non-default (custom) rules have been enabled - see [OWASP PTK Options](/docs/desktop/addons/owasp-ptk/ptk-options/) for more details.
+
+
+Alerts raised by DAST rules which duplicate ZAP's own scan rules are also tagged with:
+
+* **TOOL_PTK_ZAP_DUP** — added to alerts raised by DAST rules which find the same issues as ZAP scan rules, so that they can be filtered out. These rules do not have any of the ZAP scan policy tags.{#tool_ptk_zap_dup}
+{#tool_ptk_zap_dup}
+
+
+The other PTK rules are also tagged with the ZAP scan policy tags (e.g. POLICY_QA_STD), so that tag-based scan policies
+can select them.
 
 
 You can enable and disable OWASP PTK and other browser extensions via the Selenium Options page.
