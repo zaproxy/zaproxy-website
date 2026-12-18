@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: network
-    version: 0.33.0
+    version: 0.34.0
 ---
 
 # Network Add-on

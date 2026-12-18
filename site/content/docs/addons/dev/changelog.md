@@ -6,13 +6,42 @@ weight: 1
 cascade:
   addon:
     id: dev
-    version: 0.10.0
+    version: 0.11.0
 ---
 
 # Changelog
 All notable changes to this add-on will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## [0.11.0] - 2026-12-18
+### Added
+
+- Add more auth examples:
+ - Login form with existing (invalid) values for the credentials.
+ - A div that may obscure the login fields with all requiring scrolling.
+ - Login with a non std header and unrelated (but required) cookies.
+ - Login with no link to the login form. Access is only via a redirect to a one time URL.
+ - Login with fields under shadow DOM.
+ - Login where the session token is base64 encoded when passed to the browser.
+ - HTML page with input elements added with increasing delays.
+ - A mock MS online login.
+ - Login using HTTP basic authentication.
+ - A mock MS online login which uses a popup window.
+ - A login which requires a client certificate.
+ - A mock OAuth2 authorization server, supporting all four grant types (authorization code with PKCE, client credentials, password, and refresh token, with the refresh token rotated on every use), an RFC 7662 token introspection endpoint, plus a demo relying-party app. Optional test-only token request params (`expires_in`, `require_client_auth_method`, `simulate_error`, `refresh_error`, `revoke_refreshed`, `fail_after`, `omit_expires_in`) allow manually exercising token expiry, strict client authentication checking, refresh token failures, access tokens that are revoked after being refreshed, and failure responses that a real IdP can't be configured to produce on demand.
+- The state of the test apps (e.g. the tokens issued) is reset when the ZAP session changes.
+- A "full" app section with a simple form-based authenticated app containing injection vulnerabilities.
+- Random pages (/rnd/simple) for testing spider scalability — configurable number of pages and links per page, generated on the fly.
+- Allow other add-ons to plug their own test apps into the dev server (`ExtensionDev.getTestServer()`, `TestProxyServer.addDirectory` / `removeDirectory`).
+- Allow test apps to stream responses, for example ones which trickle in or never finish, with a reusable `StreamPage`.
+- Reusable pages and directory for token based test apps (`JsonTokenLoginPage`, `TokenVerificationPage`, `TokenProtectedPage`, `TokenAccessCountsPage`, `TokenAuthDirectory`), used by the OpenAPI simple auth app and the test apps of other add-ons. The `TokenAuthDirectory` has a config page (`TokenAuthConfigPage`) to reject all of the tokens after a number of authorised requests.
+- Serve `.wsdl`, `.xml`, and `.graphql` static files with the appropriate content type.
+
+### Changed
+- Update minimum ZAP version to 2.17.0.
+- The static files of the test apps are now in `<ZAP home>/addOnData/dev/server` instead of `<ZAP home>/dev-add-on`.
+- The OpenAPI simple auth app (`/api/openapi/simple-auth`) is a `TokenAuthDirectory`, with the access counts and config pages, and its definition has 3 operations (`GET`, `POST` and `PUT`).
 
 ## [0.10.0] - 2025-05-15
 ### Added
@@ -88,6 +117,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - First version.
 
+[0.11.0]: https://github.com/zaproxy/zap-extensions/releases/dev-v0.11.0
 [0.10.0]: https://github.com/zaproxy/zap-extensions/releases/dev-v0.10.0
 [0.9.0]: https://github.com/zaproxy/zap-extensions/releases/dev-v0.9.0
 [0.8.0]: https://github.com/zaproxy/zap-extensions/releases/dev-v0.8.0

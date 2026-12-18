@@ -8,10 +8,10 @@ aliases:
 cascade:
   addon:
     id: client
-    version: 0.35.0
+    version: 0.36.0
 sbom:
   format: CycloneDX
-  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/client-v0.35.0/bom.json
+  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/client-v0.36.0/bom.json
   components:
   - name: annotations
     version: 26.1.0
@@ -68,7 +68,7 @@ sbom:
     version: 1.18.17
     licenses: Apache-2.0
   - name: byte-buddy-agent
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: caffeine
     version: 3.0.5
@@ -77,10 +77,22 @@ sbom:
     version: 3.43.0
     licenses: MIT
   - name: classgraph
-    version: 4.8.184
+    version: 5.0.1
     licenses: MIT
+  - name: classgraph-base
+    version: 5.0.1
+    licenses: MIT
+  - name: classgraph-classpath
+    version: 5.0.1
+    licenses: MIT
+  - name: classgraph-vfs
+    version: 5.0.1
+    licenses: MIT
+  - name: clientTest
+    version: 0.0.1
+    licenses: ''
   - name: commonlib
-    version: 1.45.0
+    version: 1.46.0
     licenses: ''
   - name: commons-beanutils
     version: 1.11.0
@@ -151,6 +163,9 @@ sbom:
   - name: datanucleus-rdbms
     version: 6.0.10
     licenses: Apache-2.0
+  - name: dev
+    version: 0.11.0
+    licenses: ''
   - name: error_prone_annotation
     version: 2.42.0
     licenses: Apache-2.0
@@ -188,10 +203,10 @@ sbom:
     version: '3.7'
     licenses: Apache-2.0
   - name: flyway-core
-    version: 13.12.2
+    version: 13.14.0
     licenses: Apache-2.0
   - name: flyway-database-hsqldb
-    version: 13.12.2
+    version: 13.14.0
     licenses: Apache-2.0
   - name: glassfish-corba-omgapi
     version: 4.2.2
@@ -227,25 +242,25 @@ sbom:
     version: 2.7.4
     licenses: HSQLDB License, a BSD open source license
   - name: htmlunit
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-core-js
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-csp
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-cssparser
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-websocket-client
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-xpath
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit3-driver
-    version: 4.52.0
+    version: 4.54.0
     licenses: Apache-2.0
   - name: httpclient
     version: 4.5.14
@@ -398,10 +413,10 @@ sbom:
     version: 1.18.48
     licenses: MIT
   - name: mockito-core
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: mockito-junit-jupiter
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: nanohttpd
     version: 2.3.1
@@ -425,7 +440,7 @@ sbom:
     version: 1.24.0
     licenses: Apache-2.0
   - name: neko-htmlunit
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: netty-buffer
     version: 4.1.134.Final
@@ -457,9 +472,6 @@ sbom:
   - name: network
     version: 0.34.0
     licenses: ''
-  - name: objenesis
-    version: '3.3'
-    licenses: Apache-2.0
   - name: opentelemetry-api
     version: 1.68.0
     licenses: Apache-2.0
@@ -536,61 +548,61 @@ sbom:
     version: 45.21.0
     licenses: ''
   - name: selenium
-    version: 15.61.0
+    version: 15.63.0
     licenses: ''
   - name: selenium-api
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-chrome-driver
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-chromium-driver
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-devtools-latest
-    version: 4.53.0
-    licenses: Apache-2.0
-  - name: selenium-devtools-v155
-    version: 4.53.0
-    licenses: Apache-2.0
-  - name: selenium-devtools-v156
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-devtools-v157
-    version: 4.53.0
+    version: 4.55.0
+    licenses: Apache-2.0
+  - name: selenium-devtools-v158
+    version: 4.55.0
+    licenses: Apache-2.0
+  - name: selenium-devtools-v159
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-edge-driver
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-firefox-driver
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-http
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-ie-driver
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-java
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-json
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-manager
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-os
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-remote-driver
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-safari-driver
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-support
-    version: 4.53.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: service
     version: 1.24.0
@@ -614,7 +626,7 @@ sbom:
     version: 4.8.6
     licenses: LGPL-2.1-only
   - name: sqlite-jdbc
-    version: 3.54.1.0
+    version: 3.55.0.0
     licenses: Apache-2.0
   - name: stax2-api
     version: 4.3.1
@@ -638,7 +650,7 @@ sbom:
     version: 2.17.0
     licenses: Apache-2.0
   - name: zest
-    version: 0.36.0
+    version: 0.37.0
     licenses: MPL-2.0
   - name: zest
     version: 48.15.0

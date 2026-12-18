@@ -8,10 +8,10 @@ aliases:
 cascade:
   addon:
     id: selenium
-    version: 15.62.0
+    version: 15.63.0
 sbom:
   format: CycloneDX
-  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/selenium-v15.62.0/bom.json
+  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/selenium-v15.63.0/bom.json
   components:
   - name: annotations
     version: 26.1.0
@@ -62,7 +62,7 @@ sbom:
     version: 1.18.17
     licenses: Apache-2.0
   - name: byte-buddy-agent
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: caffeine
     version: 3.0.5
@@ -71,7 +71,7 @@ sbom:
     version: 3.43.0
     licenses: MIT
   - name: commonlib
-    version: 1.45.0
+    version: 1.46.0
     licenses: ''
   - name: commons-beanutils
     version: 1.11.0
@@ -185,25 +185,25 @@ sbom:
     version: 2.7.4
     licenses: HSQLDB License, a BSD open source license
   - name: htmlunit
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-core-js
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-csp
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-cssparser
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-websocket-client
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit-xpath
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: htmlunit3-driver
-    version: 4.52.0
+    version: 4.54.0
     licenses: Apache-2.0
   - name: httpclient
     version: 4.5.14
@@ -338,10 +338,10 @@ sbom:
     version: 1.18.48
     licenses: MIT
   - name: mockito-core
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: mockito-junit-jupiter
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: nanohttpd
     version: 2.3.1
@@ -365,7 +365,7 @@ sbom:
     version: 1.24.0
     licenses: Apache-2.0
   - name: neko-htmlunit
-    version: 5.7.0
+    version: 5.9.0
     licenses: Apache-2.0
   - name: netty-buffer
     version: 4.1.134.Final
@@ -397,9 +397,6 @@ sbom:
   - name: network
     version: 0.34.0
     licenses: ''
-  - name: objenesis
-    version: '3.3'
-    licenses: Apache-2.0
   - name: opentelemetry-api
     version: 1.68.0
     licenses: Apache-2.0
@@ -470,58 +467,58 @@ sbom:
     version: 3.6.0
     licenses: BSD-3-Clause
   - name: selenium-api
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-chrome-driver
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-chromium-driver
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-devtools-latest
-    version: 4.54.0
-    licenses: Apache-2.0
-  - name: selenium-devtools-v156
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-devtools-v157
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-devtools-v158
-    version: 4.54.0
+    version: 4.55.0
+    licenses: Apache-2.0
+  - name: selenium-devtools-v159
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-edge-driver
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-firefox-driver
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-http
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-ie-driver
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-java
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-json
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-manager
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-os
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-remote-driver
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-safari-driver
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: selenium-support
-    version: 4.54.0
+    version: 4.55.0
     licenses: Apache-2.0
   - name: service
     version: 1.24.0

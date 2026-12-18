@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: retire
-    version: 0.70.0
+    version: 0.71.0
 ---
 
 # Retire.js {#id-10003}
