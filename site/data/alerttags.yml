@@ -1729,6 +1729,9 @@ TOOL_PTK_ACTIVE_DEFAULT:
 TOOL_PTK_PASSIVE_DEFAULT:
   link: https://www.zaproxy.org/docs/desktop/addons/owasp-ptk/#tool_ptk_passive_default
 
+TOOL_PTK_ZAP_DUP:
+  link: https://www.zaproxy.org/docs/desktop/addons/owasp-ptk/#tool_ptk_zap_dup
+
 WSTG-v42-APIT-01:
   link: https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/12-API_Testing/01-Testing_GraphQL/
 
