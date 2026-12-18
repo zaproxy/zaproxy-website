@@ -49,40 +49,57 @@ Summary items fall into two categories:
 * **Pass/Fail items** : Use a boolean `passed` field to indicate success or failure.
 * **Value-based items** : Use a numeric `value` field (count) instead of `passed`.
 
-| Key                               | Passed      | Description                       |
-|:----------------------------------|:------------|:----------------------------------|
-| auth.summary.auth                 | false       | Authentication failed             |
-| auth.summary.auth                 | true        | Authentication appeared to work   |
-| auth.summary.password             | false       | Password field not identified     |
-| auth.summary.password             | true        | Password field identified         |
-| auth.summary.session              | false       | Session Handling not identified   |
-| auth.summary.session              | true        | Session Handling identified       |
-| auth.summary.username             | false       | Username field not identified     |
-| auth.summary.username             | true        | Username field identified         |
-| auth.summary.verif                | false       | Verification URL not identified   |
-| auth.summary.verif                | true        | Verification URL identified       |
-| auth.summary.connection_successes | Value Based | Responses received                |
-| auth.summary.connection_failures  | Value Based | Communication or network failures |
+| Key                               | Passed      | Description                                                                                      |
+|:----------------------------------|:------------|:-------------------------------------------------------------------------------------------------|
+| auth.summary.auth                 | false       | Authentication failed                                                                            |
+| auth.summary.auth                 | true        | Authentication appeared to work                                                                  |
+| auth.summary.password             | false       | Password field not identified                                                                    |
+| auth.summary.password             | true        | Password field identified                                                                        |
+| auth.summary.session              | false       | Session Handling not identified                                                                  |
+| auth.summary.session              | true        | Session Handling identified                                                                      |
+| auth.summary.username             | false       | Username field not identified                                                                    |
+| auth.summary.username             | true        | Username field identified                                                                        |
+| auth.summary.verif                | false       | Verification URL not identified                                                                  |
+| auth.summary.verif                | true        | Verification URL identified                                                                      |
+| auth.summary.verif                | true        | Verification method identified (requests or responses verified, so there is no verification URL) |
+| auth.summary.connection_successes | Value Based | Responses received                                                                               |
+| auth.summary.connection_failures  | Value Based | Communication or network failures                                                                |
+| auth.summary.requests_loggedin    | Value Based | Requests authenticated                                                                           |
+| auth.summary.requests_loggedout   | Value Based | Requests not authenticated                                                                       |
+| auth.summary.requests_unknown     | Value Based | Requests with an unknown authentication state                                                    |
 
 
 The connection success and failure items use a numeric `value` instead of
 `passed`. These counts reflect the overall results of network requests made while diagnostics are enabled,
-including responses received and any network or communication failures.
+including responses received and any network or communication failures. They are included whether or not a context
+has authentication configured, as long as ZAP's in-memory statistics are available.
+
+
+The requests items are only included when the `diagnostics` job records with the
+`session_status` type (see [Automation Framework](/docs/desktop/addons/authentication-helper/automation/)), and also use a numeric
+`value`: the number of requests (or polls, with poll verification) whose responses matched the logged in
+indicator, the logged out indicator, or neither. The `auth.summary.auth` item is then given by these
+requests, instead of by the logins: it passes if there are authenticated requests and none were not authenticated.
+If the verification only has a logged out indicator the requests in an unknown state are considered authenticated,
+as ZAP does.
 
 #### Failure Details
 
 The following failure detail items are used:
 
-| Key                               | Description                                                                            |
-|:----------------------------------|:---------------------------------------------------------------------------------------|
-| auth.failure.overall              | All authentication elements passed yet authentication was deemed a failure in the end. |
-| auth.failure.pass_count           | No successful browser logins.                                                          |
-| auth.failure.session_mgmt         | Failed to identify session management.                                                 |
-| auth.failure.logged_in            | No indication found of being logged in.                                                |
-| auth.failure.login_failures       | One or more failed logins.                                                             |
-| auth.failure.no_successful_logins | No successful browser logins.                                                          |
-| auth.failure.verif_ident          | Failed to identify verification URL.                                                   |
-| auth.failure.af_plan_errors       | There were Automation Framework plan errors.                                           |
+| Key                                    | Description                                                                            |
+|:---------------------------------------|:---------------------------------------------------------------------------------------|
+| auth.failure.overall                   | All authentication elements passed yet authentication was deemed a failure in the end. |
+| auth.failure.pass_count                | No successful browser logins.                                                          |
+| auth.failure.session_mgmt              | Failed to identify session management.                                                 |
+| auth.failure.logged_in                 | No indication found of being logged in.                                                |
+| auth.failure.login_failures            | One or more failed logins.                                                             |
+| auth.failure.no_successful_logins      | No successful browser logins.                                                          |
+| auth.failure.verif_ident               | Failed to identify verification URL.                                                   |
+| auth.failure.verif_failed              | Authentication verification failed.                                                    |
+| auth.failure.af_plan_errors            | There were Automation Framework plan errors.                                           |
+| auth.failure.requests_logged_out       | One or more requests were not authenticated (`session_status` only).                   |
+| auth.failure.no_authenticated_requests | No requests were authenticated (`session_status` only).                                |
 
 ### Automation Framework Environment
 
@@ -202,12 +219,15 @@ When this section is enabled the diagnostic object can, optionally, include the 
 
 #### HTTP Messages for Diagnostics
 
-When this section is enabled the step can, optionally, include HTTP messages that were sent during the step. Each message contains the request/response headers and bodies.
+When this section is enabled the step can, optionally, include HTTP messages that were sent during the step. Each message contains the request/response headers and bodies, the name of the first context the message's URL matches, and whether the message matches that context's logged in and logged out indicators, tested as the context's verification strategy does (the request, the response, or both). The context and match fields are `null` when they could not be evaluated (no matching context, the indicator is not set, the verification is by polling or auto-detect, or the response is needed but missing).
 
 ```
 	"messages": [
 		{
 			"created": "0000-00-00T00:00:00.000000Z",
+			"context": "Context 1",
+			"loggedInMatch": true,
+			"loggedOutMatch": false,
 			"requestHeader": "GET http://example.com/login HTTP/1.1",
 			"requestBody": "",
 			"responseHeader": "HTTP/1.1 200 OK",

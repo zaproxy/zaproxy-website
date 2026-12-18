@@ -6,13 +6,17 @@ weight: 1
 cascade:
   addon:
     id: webdriverwindows
-    version: '239'
+    version: '240'
 ---
 
 # Changelog
 All notable changes to this add-on will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## [240] - 2026-12-18
+### Changed
+- Update ChromeDriver to 159.0.8154.112.
 
 ## [239] - 2026-12-12
 ### Changed
@@ -997,6 +1001,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - First release: Firefox v0.13.0 Chrome v2.27 IE 3.0.0
 
+[240]: https://github.com/zaproxy/zap-extensions/releases/webdriverwindows-v240
 [239]: https://github.com/zaproxy/zap-extensions/releases/webdriverwindows-v239
 [238]: https://github.com/zaproxy/zap-extensions/releases/webdriverwindows-v238
 [237]: https://github.com/zaproxy/zap-extensions/releases/webdriverwindows-v237
