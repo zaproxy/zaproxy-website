@@ -15,7 +15,7 @@ If you would like to help with this effort then please get in touch :grin:.
 
 #### Keycloak
 
-* Documentation: https://www.keycloak.org/docs/latest/securing_apps/#_resource_owner_password_credentials_flow
+* Documentation: https://www.keycloak.org/securing-apps/overview
 * Test service: none
 
 Suggested way to get a session token using a direct grant:
