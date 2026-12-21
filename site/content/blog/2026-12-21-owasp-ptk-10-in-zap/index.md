@@ -23,9 +23,14 @@ Version [0.12.0 of the OWASP PTK add-on](https://www.zaproxy.org/docs/addons/ptk
 bundles [OWASP PTK 10.0.0](https://github.com/DenisPodgurskii/pentestkit/releases/tag/v10.0.0)
 for Chromium-based browsers and Firefox.
 
-You can check the add-on version under **Manage Add-ons → Installed**. The number you'll
-see there is **0.12.0**. That's the ZAP add-on version. **10.0.0** is the version of the
-browser extension it installs for you.
+With PTK 10.0.0, you should see fewer false positives when PTK analyses JavaScript
+and monitors how your application behaves in the browser. Long-running scans are
+also more stable in Chrome and Edge. We've fixed several issues that could affect
+scans of applications that require you to sign in.
+
+We've also improved how ZAP and PTK work together during automated scans. ZAP now
+waits for PTK to be ready before scanning starts and gives it time to send back
+the last findings before closing the browser.
 
 ![OWASP PTK 0.12.0 selected in ZAP's installed add-ons](images/ptk-installed.png)
 
