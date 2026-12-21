@@ -72,11 +72,11 @@ bluesky:
   note: "BBA is failing verification detection."
   plans:
     stdbba:
-      auth: true
+      auth: false
       username: true
       password: true
-      session: true
-      verification: true
+      session: false
+      verification: false
 ctflearn:
   site: "https://ctflearn.com"
   note: ""
@@ -101,9 +101,9 @@ hackyourself:
   plans:
     stdbba:
       auth: false
-      username: true
-      password: true
-      session: true
+      username: false
+      password: false
+      session: false
       verification: false
 infosecex:
   site: "https://infosec.exchange"
@@ -129,7 +129,7 @@ linkedin:
   site: "https://www.linkedin.com"
   plans:
     stdbba:
-      auth: true
+      auth: false
       username: true
       password: true
       session: true
@@ -138,11 +138,11 @@ mozbugz:
   site: "https://bugzilla.mozilla.org"
   plans:
     stdbba:
-      auth: true
+      auth: false
       username: true
       password: true
       session: true
-      verification: true
+      verification: false
 phpspark:
   site: "http://php.testsparker.com"
   plans:
@@ -157,8 +157,8 @@ reddit:
   plans:
     stdbba:
       auth: false
-      username: true
-      password: true
+      username: false
+      password: false
       session: true
       verification: true
 spotify:
@@ -166,11 +166,11 @@ testasp:
   site: "http://testasp.vulnweb.com"
   plans:
     stdbba:
-      auth: true
+      auth: false
       username: true
       password: true
       session: true
-      verification: true
+      verification: false
 testfire:
   site: "http://testfire.net"
   plans:
@@ -197,28 +197,28 @@ testhtml5:
   plans:
     stdbba:
       auth: false
-      username: true
-      password: true
+      username: false
+      password: false
       session: false
-      verification: true
+      verification: false
 testphp:
   site: "http://testphp.vulnweb.com"
   note: ""
   plans:
     stdbba:
-      auth: true
-      username: true
-      password: true
-      session: true
-      verification: true
+      auth: false
+      username: false
+      password: false
+      session: false
+      verification: false
 wikipedia:
   site: "https://en.wikipedia.org"
   note: ""
   plans:
     stdbba:
-      auth: true
-      username: true
-      password: true
+      auth: false
+      username: false
+      password: false
       session: true
       verification: true
 zoom:
