@@ -240,17 +240,17 @@ details:
   ajax: Fail
   ajax_trend: stable
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 80%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/11-fetch-get
   scheme: http
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: Pass
-  ajax_trend: up
-  ajax_prev: 83%
+  ajax: 40%
+  ajax_trend: down
+  ajax_prev: Pass
   client: Pass
   client_trend: stable
   client_prev: Pass
@@ -295,8 +295,8 @@ details:
   ajax: Fail
   ajax_trend: stable
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: Fail
+  client_trend: down
   client_prev: Pass
 - path: /score/frames/04-shadow-dom-closed
   scheme: http
@@ -361,8 +361,8 @@ details:
   ajax: Fail
   ajax_trend: stable
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 60%
+  client_trend: down
   client_prev: Pass
 - path: /score/js-events/06-dialog-modal
   scheme: http
@@ -493,8 +493,8 @@ details:
   ajax: Fail
   ajax_trend: stable
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: Fail
+  client_trend: down
   client_prev: Pass
 - path: /score/links/04-svg-anchor
   scheme: http
@@ -504,8 +504,8 @@ details:
   ajax: Fail
   ajax_trend: stable
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: Fail
+  client_trend: down
   client_prev: Pass
 - path: /score/links/05-target-blank
   scheme: http
@@ -537,8 +537,8 @@ details:
   ajax: Fail
   ajax_trend: stable
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: Fail
+  client_trend: down
   client_prev: Pass
 - path: /score/navigation/01-meta-refresh
   scheme: http
@@ -622,9 +622,9 @@ details:
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: 86%
-  ajax_trend: up
-  ajax_prev: 67%
+  ajax: 20%
+  ajax_trend: down
+  ajax_prev: 86%
   client: Pass
   client_trend: stable
   client_prev: Pass
@@ -633,9 +633,9 @@ details:
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: 43%
+  ajax: Pass
   ajax_trend: up
-  ajax_prev: 33%
+  ajax_prev: 43%
   client: Pass
   client_trend: stable
   client_prev: Pass
@@ -651,9 +651,9 @@ details:
   client_trend: stable
   client_prev: Pass
 tests: 59
-passes: 47
+passes: 41
 standardPasses: 21
 ajaxPasses: 30
-clientPasses: 47
-fails: 12
-score: 80%
+clientPasses: 41
+fails: 18
+score: 69%
