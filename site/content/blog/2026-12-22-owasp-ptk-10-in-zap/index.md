@@ -5,7 +5,7 @@ summary: >
   offscreen in Chromium, captures JavaScript for SAST and reports runtime
   evidence in ZAP alerts. See how those changes affect the alerts you review in ZAP.
 type: post
-date: "2026-12-21"
+date: "2026-12-22"
 tags:
 - blog
 - owasp-ptk
