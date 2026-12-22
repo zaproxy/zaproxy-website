@@ -59,13 +59,18 @@ details:
 - path: /location/hash/input.formaction
   rule: 210000
   score: 71%
-  trend: down
-  prev: Pass
+  trend: stable
+  prev: 71%
 - path: /location/hash/input.formaction
   rule: 220010
   score: Pass
   trend: stable
   prev: Pass
+- path: /location/hash/link.href
+  rule: 210000
+  score: 14%
+  trend: up
+  prev: Fail
 - path: /location/hash/link.href
   rule: 220009
   score: Pass
