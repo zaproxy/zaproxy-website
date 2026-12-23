@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: ptk
-    version: 0.12.0
+    version: 0.13.0
 ---
 
 # OWASP PTK
@@ -56,6 +56,8 @@ Alerts raised by DAST rules which duplicate ZAP's own scan rules are also tagged
 
 The other PTK rules are also tagged with the ZAP scan policy tags (e.g. POLICY_QA_STD), so that tag-based scan policies
 can select them.
+The PTK active scan rule (230000) runs the DAST and IAST rules, so it has all of the scan policy tags used by
+those rules - otherwise none of them would be run by a policy which selects them.
 
 
 You can enable and disable OWASP PTK and other browser extensions via the Selenium Options page.

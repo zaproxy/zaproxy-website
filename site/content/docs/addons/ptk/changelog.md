@@ -6,13 +6,30 @@ weight: 1
 cascade:
   addon:
     id: ptk
-    version: 0.12.0
+    version: 0.13.0
 ---
 
 # Changelog
 All notable changes to this add-on will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## 0.13.0 - 2026-12-23
+### Changed
+- The PTK active scan rule (230000) has the superset of the scan policy tags of the PTK DAST and IAST rules,
+  as it needs to be in a policy for any of them to be run.
+- The PTK SAST alerts have the passive source, so that they are treated like other passive alerts
+  (e.g. by the Automation Framework passiveScan-wait alert tests).
+
+### Fixed
+- PTK alerts without a captured message are raised on the matching message in the Sites tree,
+  previously a copy of that message was stored for each alert, with the active scan history type.
+- PTK alerts with an input vector longer than 256 characters, or a parameter or attack longer than 32768 characters,
+  were not stored (the database rejected them), which could also leave the browser waiting several minutes to close.
+- Browsers launched by ZAP without the PTK browser extension (e.g. if it is disabled in the Selenium options)
+  are ignored by PTK, previously their close was delayed while waiting for PTK and a misleading warning logged.
+- PTK alerts with a captured message whose URL has an encoded hash (%23) in its path or query
+  are raised on the correct URL, previously the URL was truncated at the encoded hash as if it were a fragment.
 
 ## 0.12.0 - 2026-12-16
 ### Added
