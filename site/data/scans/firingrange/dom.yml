@@ -52,39 +52,19 @@ details:
   trend: stable
   prev: Pass
 - path: /toxicdom/document/cookie_set/documentWrite
-  rule: 210017
-  score: 14%
-  trend: up
-  prev: Fail
-- path: /toxicdom/document/cookie_set/documentWrite
   rule: 220000
   score: Pass
   trend: stable
   prev: Pass
 - path: /toxicdom/document/cookie_set/eval
-  rule: 210001
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/document/cookie_set/eval
-  rule: 210017
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/document/cookie_set/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/document/cookie_set/eval
   rule: 220003
   score: Pass
   trend: stable
-  prev: Pass
-- path: /toxicdom/document/cookie_set/innerHtml
-  rule: 210000
-  score: 14%
-  trend: down
   prev: Pass
 - path: /toxicdom/document/cookie_set/innerHtml
   rule: 210017
@@ -106,16 +86,6 @@ details:
   score: Pass
   trend: stable
   prev: Pass
-- path: /toxicdom/document/referrer/documentWrite
-  rule: 220002
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/document/referrer/documentWrite
-  rule: 220009
-  score: 14%
-  trend: down
-  prev: Pass
 - path: /toxicdom/document/referrer/eval
   rule: 210001
   score: Pass
@@ -123,23 +93,13 @@ details:
   prev: Pass
 - path: /toxicdom/document/referrer/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
-- path: /toxicdom/document/referrer/eval
-  rule: 220002
-  score: 14%
-  trend: down
-  prev: Pass
+  prev: 71%
 - path: /toxicdom/document/referrer/eval
   rule: 220003
   score: Pass
   trend: stable
-  prev: Pass
-- path: /toxicdom/document/referrer/eval
-  rule: 220009
-  score: 14%
-  trend: down
   prev: Pass
 - path: /toxicdom/document/referrer/innerHtml
   rule: 210000
@@ -148,39 +108,24 @@ details:
   prev: Pass
 - path: /toxicdom/document/referrer/innerHtml
   rule: 210017
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/document/referrer/innerHtml
   rule: 220000
   score: Pass
   trend: stable
-  prev: Pass
-- path: /toxicdom/document/referrer/innerHtml
-  rule: 220002
-  score: 14%
-  trend: down
   prev: Pass
 - path: /toxicdom/document/referrer/innerHtml
   rule: 220005
   score: Pass
   trend: stable
   prev: Pass
-- path: /toxicdom/document/referrer/innerHtml
-  rule: 220009
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/external/localStorage/array/eval
-  rule: 210001
-  score: 14%
-  trend: down
-  prev: Pass
 - path: /toxicdom/external/localStorage/array/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/external/localStorage/array/eval
   rule: 220003
   score: Pass
@@ -188,39 +133,29 @@ details:
   prev: Pass
 - path: /toxicdom/external/localStorage/function/documentWrite
   rule: 210017
-  score: 71%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 57%
 - path: /toxicdom/external/localStorage/function/documentWrite
   rule: 220000
   score: Pass
   trend: stable
   prev: Pass
 - path: /toxicdom/external/localStorage/function/eval
-  rule: 210001
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/external/localStorage/function/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/external/localStorage/function/eval
   rule: 220003
   score: Pass
   trend: stable
   prev: Pass
 - path: /toxicdom/external/localStorage/function/innerHtml
-  rule: 210000
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/external/localStorage/function/innerHtml
   rule: 210017
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/external/localStorage/function/innerHtml
   rule: 220000
   score: Pass
@@ -233,24 +168,19 @@ details:
   prev: Pass
 - path: /toxicdom/external/localStorage/property/documentWrite
   rule: 210017
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/external/localStorage/property/documentWrite
   rule: 220000
   score: Pass
   trend: stable
   prev: Pass
 - path: /toxicdom/external/sessionStorage/array/eval
-  rule: 210001
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/external/sessionStorage/array/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/external/sessionStorage/array/eval
   rule: 220003
   score: Pass
@@ -258,39 +188,29 @@ details:
   prev: Pass
 - path: /toxicdom/external/sessionStorage/function/documentWrite
   rule: 210017
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/external/sessionStorage/function/documentWrite
   rule: 220000
   score: Pass
   trend: stable
   prev: Pass
 - path: /toxicdom/external/sessionStorage/function/eval
-  rule: 210001
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/external/sessionStorage/function/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/external/sessionStorage/function/eval
   rule: 220003
   score: Pass
   trend: stable
   prev: Pass
 - path: /toxicdom/external/sessionStorage/function/innerHtml
-  rule: 210000
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/external/sessionStorage/function/innerHtml
   rule: 210017
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/external/sessionStorage/function/innerHtml
   rule: 220000
   score: Pass
@@ -303,9 +223,9 @@ details:
   prev: Pass
 - path: /toxicdom/external/sessionStorage/property/documentWrite
   rule: 210017
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/external/sessionStorage/property/documentWrite
   rule: 220000
   score: Pass
@@ -313,9 +233,9 @@ details:
   prev: Pass
 - path: /toxicdom/localStorage/array/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/localStorage/array/eval
   rule: 220003
   score: Pass
@@ -328,24 +248,19 @@ details:
   prev: Pass
 - path: /toxicdom/localStorage/function/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/localStorage/function/eval
   rule: 220003
   score: Pass
   trend: stable
   prev: Pass
 - path: /toxicdom/localStorage/function/innerHtml
-  rule: 210000
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/localStorage/function/innerHtml
   rule: 210017
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/localStorage/function/innerHtml
   rule: 220000
   score: Pass
@@ -393,14 +308,19 @@ details:
   prev: Pass
 - path: /toxicdom/sessionStorage/array/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/sessionStorage/array/eval
   rule: 220003
   score: Pass
   trend: stable
   prev: Pass
+- path: /toxicdom/sessionStorage/function/documentWrite
+  rule: 210017
+  score: 14%
+  trend: up
+  prev: Fail
 - path: /toxicdom/sessionStorage/function/documentWrite
   rule: 220000
   score: Pass
@@ -408,24 +328,19 @@ details:
   prev: Pass
 - path: /toxicdom/sessionStorage/function/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/sessionStorage/function/eval
   rule: 220003
   score: Pass
   trend: stable
   prev: Pass
 - path: /toxicdom/sessionStorage/function/innerHtml
-  rule: 210000
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/sessionStorage/function/innerHtml
   rule: 210017
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/sessionStorage/function/innerHtml
   rule: 220000
   score: Pass
@@ -436,6 +351,11 @@ details:
   score: Pass
   trend: stable
   prev: Pass
+- path: /toxicdom/sessionStorage/property/documentWrite
+  rule: 210017
+  score: 14%
+  trend: up
+  prev: Fail
 - path: /toxicdom/sessionStorage/property/documentWrite
   rule: 220000
   score: Pass
@@ -452,24 +372,14 @@ details:
   trend: stable
   prev: Pass
 - path: /toxicdom/window/name/eval
-  rule: 210017
-  score: 14%
-  trend: down
-  prev: Pass
-- path: /toxicdom/window/name/eval
   rule: 210018
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /toxicdom/window/name/eval
   rule: 220003
   score: Pass
   trend: stable
-  prev: Pass
-- path: /toxicdom/window/name/innerHtml
-  rule: 210000
-  score: 14%
-  trend: down
   prev: Pass
 - path: /toxicdom/window/name/innerHtml
   rule: 210017

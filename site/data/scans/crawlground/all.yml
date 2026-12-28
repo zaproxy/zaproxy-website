@@ -9,19 +9,19 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/buttons/02-div-onclick
   scheme: http
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/dynamic-content/01-fetch-injected
   scheme: http
@@ -31,8 +31,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/dynamic-content/02-fetch-injected
   scheme: http
@@ -42,8 +42,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/dynamic-content/03-intersection-observer
   scheme: http
@@ -75,8 +75,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/dynamic-content/06-websocket-injected
   scheme: http
@@ -86,8 +86,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/dynamic-content/07-load-more
   scheme: http
@@ -97,8 +97,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/dynamic-content/08-template-element
   scheme: http
@@ -108,8 +108,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/dynamic-content/09-infinite-scroll
   scheme: http
@@ -130,8 +130,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/01-get-form
   scheme: http
@@ -141,30 +141,30 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/02-post-form
   scheme: http
   standard: Pass
   standard_trend: stable
   standard_prev: Pass
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/03-image-input
   scheme: http
   standard: Pass
   standard_trend: stable
   standard_prev: Pass
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/04-select-field
   scheme: http
@@ -174,8 +174,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/05-fetch-post
   scheme: http
@@ -185,30 +185,30 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/06-radio-buttons
   scheme: http
   standard: Pass
   standard_trend: stable
   standard_prev: Pass
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/07-checkboxes
   scheme: http
   standard: Pass
   standard_trend: stable
   standard_prev: Pass
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/08-formaction-override
   scheme: http
@@ -218,8 +218,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/09-js-form-submit
   scheme: http
@@ -229,8 +229,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/10-multistep-wizard
   scheme: http
@@ -240,7 +240,7 @@ details:
   ajax: Fail
   ajax_trend: stable
   ajax_prev: Fail
-  client: 80%
+  client: 43%
   client_trend: down
   client_prev: Pass
 - path: /score/forms/11-fetch-get
@@ -248,11 +248,11 @@ details:
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: 40%
-  ajax_trend: down
-  ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  ajax: 71%
+  ajax_trend: up
+  ajax_prev: 60%
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/forms/12-xhr-post
   scheme: http
@@ -262,8 +262,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/frames/01-iframe-srcdoc
   scheme: http
@@ -297,7 +297,7 @@ details:
   ajax_prev: Fail
   client: Fail
   client_trend: down
-  client_prev: Pass
+  client_prev: 20%
 - path: /score/frames/04-shadow-dom-closed
   scheme: http
   standard: Fail
@@ -328,8 +328,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/js-events/03-focus-injected
   scheme: http
@@ -347,33 +347,33 @@ details:
   standard: Pass
   standard_trend: stable
   standard_prev: Pass
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/js-events/05-multilevel-dropdown
   scheme: http
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: 60%
+  client: 57%
   client_trend: down
-  client_prev: Pass
+  client_prev: 80%
 - path: /score/js-events/06-dialog-modal
   scheme: http
   standard: Pass
   standard_trend: stable
   standard_prev: Pass
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/js-events/07-dblclick
   scheme: http
@@ -416,8 +416,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/js-events/11-popover
   scheme: http
@@ -427,19 +427,19 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/js-events/12-pointer-events
   scheme: http
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/js-events/13-long-press
   scheme: http
@@ -460,8 +460,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/links/01-anchor-href
   scheme: http
@@ -471,8 +471,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/links/02-js-built-href
   scheme: http
@@ -482,8 +482,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/links/03-noscript
   scheme: http
@@ -495,7 +495,7 @@ details:
   ajax_prev: Fail
   client: Fail
   client_trend: down
-  client_prev: Pass
+  client_prev: 20%
 - path: /score/links/04-svg-anchor
   scheme: http
   standard: Pass
@@ -506,7 +506,7 @@ details:
   ajax_prev: Fail
   client: Fail
   client_trend: down
-  client_prev: Pass
+  client_prev: 20%
 - path: /score/links/05-target-blank
   scheme: http
   standard: Pass
@@ -515,8 +515,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/links/06-javascript-href
   scheme: http
@@ -526,8 +526,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/links/07-image-map
   scheme: http
@@ -539,7 +539,7 @@ details:
   ajax_prev: Fail
   client: Fail
   client_trend: down
-  client_prev: Pass
+  client_prev: 20%
 - path: /score/navigation/01-meta-refresh
   scheme: http
   standard: Pass
@@ -548,8 +548,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/navigation/02-window-location-timeout
   scheme: http
@@ -559,8 +559,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/navigation/03-history-push-state
   scheme: http
@@ -570,8 +570,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/navigation/04-hash-routing
   scheme: http
@@ -581,8 +581,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/navigation/05-window-replace
   scheme: http
@@ -592,8 +592,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/navigation/06-http-redirect
   scheme: http
@@ -603,8 +603,8 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/navigation/07-base-href
   scheme: http
@@ -614,46 +614,46 @@ details:
   ajax: Pass
   ajax_trend: stable
   ajax_prev: Pass
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/navigation/08-window-open
   scheme: http
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: 20%
-  ajax_trend: down
-  ajax_prev: 86%
-  client: Pass
-  client_trend: stable
+  ajax: 57%
+  ajax_trend: up
+  ajax_prev: 40%
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/navigation/09-history-replace-state
   scheme: http
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: Pass
+  ajax: 86%
   ajax_trend: up
-  ajax_prev: 43%
-  client: Pass
-  client_trend: stable
+  ajax_prev: 80%
+  client: 86%
+  client_trend: down
   client_prev: Pass
 - path: /score/other/01-bot-detection-globals
   scheme: http
   standard: Fail
   standard_trend: stable
   standard_prev: Fail
-  ajax: Fail
-  ajax_trend: stable
+  ajax: 14%
+  ajax_trend: up
   ajax_prev: Fail
-  client: Pass
-  client_trend: stable
+  client: 86%
+  client_trend: down
   client_prev: Pass
 tests: 59
-passes: 41
+passes: 0
 standardPasses: 21
-ajaxPasses: 30
-clientPasses: 41
-fails: 18
-score: 69%
+ajaxPasses: 29
+clientPasses: 0
+fails: 59
+score: 0%
