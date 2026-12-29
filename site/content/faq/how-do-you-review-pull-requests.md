@@ -11,6 +11,9 @@ We really appreciate all of the contributions we get, and we review every pull r
 > Please ask for an issue to be assigned to you before you start working on it, and do not submit a PR until it has been assigned to you.
 > You should also always manually test your changes before submitting a PR - automated tests are important, but they are not a substitute for checking that your changes actually work in ZAP.
 
+If you are new to contributing code to ZAP then see [Contribute: Coding](/docs/contribute/coding/), and before submitting a PR check that it follows our
+[Development Rules and Guidelines](/docs/developer/dev-rules-and-guidelines/).
+
 All PRs must be approved by 2 members of the ZAP core team before they can be merged.
 This helps us keep ZAP stable and secure, but it does mean that reviewing PRs takes a significant amount of our time.
 
@@ -32,15 +35,17 @@ To help us decide which PRs to review first we use an LLM to classify contributo
 
 The priority labels indicate how important we think the change is to ZAP and its users:
 
-* `review-priority:high`
-* `review-priority:medium`
-* `review-priority:low`
+* [`review-priority:high`](https://github.com/zaproxy/zap-extensions/pulls?q=is%3Apr+state%3Aopen+label%3Areview-priority%3Ahigh)
+* [`review-priority:medium`](https://github.com/zaproxy/zap-extensions/pulls?q=is%3Apr+state%3Aopen+label%3Areview-priority%3Amedium)
+* [`review-priority:low`](https://github.com/zaproxy/zap-extensions/pulls?q=is%3Apr+state%3Aopen+label%3Areview-priority%3Alow)
 
 The effort labels indicate how much work we think it will take to review and test the change:
 
-* `review-effort:low`
-* `review-effort:medium`
-* `review-effort:high`
+* [`review-effort:low`](https://github.com/zaproxy/zap-extensions/pulls?q=is%3Apr+state%3Aopen+label%3Areview-effort%3Alow)
+* [`review-effort:medium`](https://github.com/zaproxy/zap-extensions/pulls?q=is%3Apr+state%3Aopen+label%3Areview-effort%3Amedium)
+* [`review-effort:high`](https://github.com/zaproxy/zap-extensions/pulls?q=is%3Apr+state%3Aopen+label%3Areview-effort%3Ahigh)
+
+Each label above links to the open zap-extensions PRs which currently have that label.
 
 The LLM will link to this FAQ when it sets the initial labels.
 

@@ -11,6 +11,8 @@ This may look like a long list of rules but hopefully many of them are just good
 If you are just getting started with ZAP development then do not worry to much about them, 
 but if you plan to make bigger contributions then you should check them before making too many changes that you might need to rework.
 
+For details of how we review pull requests, and which ones we are likely to review first, see the FAQ: [How do you review pull requests?](/faq/how-do-you-review-pull-requests/)
+
 ### General Guidelines
 
 * Ease of use is key. New functionality is great too, but it should not make ZAP more complicated to use.
