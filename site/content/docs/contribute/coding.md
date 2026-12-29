@@ -22,6 +22,12 @@ You should start by becoming familiar with the ZAP Desktop app even if you plan 
 Once you have started to get familiar with it then you will need to set up a development environment - for that see the
 [ZAP Developer Guide](/docs/developer/)
 
+### Submitting Pull Requests
+
+Before submitting a pull request (PR) please check that your changes follow our [Development Rules and Guidelines](/docs/developer/dev-rules-and-guidelines/).
+
+For details of how we review PRs, including the labels we use to prioritise them, see the FAQ: [How do you review pull requests?](/faq/how-do-you-review-pull-requests/)
+
 ### What to Work On?
 
 #### Good First Issues
