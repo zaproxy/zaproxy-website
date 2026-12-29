@@ -3,9 +3,9 @@ url: https://public-firing-range.appspot.com/address
 details:
 - path: /URL/documentwrite
   rule: 210000
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /URL/documentwrite
   rule: 220000
   score: Pass
@@ -20,7 +20,7 @@ details:
   rule: 210000
   score: 71%
   trend: up
-  prev: Fail
+  prev: 57%
 - path: /baseURI/documentwrite
   rule: 220000
   score: Pass
@@ -28,9 +28,9 @@ details:
   prev: Pass
 - path: /documentURI/documentwrite
   rule: 210000
-  score: 86%
+  score: Pass
   trend: up
-  prev: Fail
+  prev: 71%
 - path: /documentURI/documentwrite
   rule: 220000
   score: Pass
@@ -170,7 +170,7 @@ details:
   rule: 210000
   score: 71%
   trend: up
-  prev: Fail
+  prev: 57%
 - path: /locationhref/documentwrite
   rule: 220000
   score: Pass
@@ -180,7 +180,7 @@ details:
   rule: 210000
   score: 71%
   trend: up
-  prev: Fail
+  prev: 57%
 - path: /locationpathname/documentwrite
   rule: 220000
   score: Pass
