@@ -8,10 +8,10 @@ aliases:
 cascade:
   addon:
     id: authhelper
-    version: 0.45.0
+    version: 0.46.0
 sbom:
   format: CycloneDX
-  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/authhelper-v0.45.0/bom.json
+  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/authhelper-v0.46.0/bom.json
   components:
   - name: annotations
     version: 26.1.0
@@ -167,7 +167,7 @@ sbom:
     version: 5.0.1
     licenses: MIT
   - name: client
-    version: 0.36.0
+    version: 0.37.0
     licenses: ''
   - name: collections
     version: 25.6.5.1
@@ -254,7 +254,7 @@ sbom:
     version: 0.1.2
     licenses: MIT
   - name: dev
-    version: 0.11.0
+    version: 0.12.0
     licenses: ''
   - name: docker-java
     version: 3.3.6
@@ -314,10 +314,10 @@ sbom:
     version: 9.13.4
     licenses: LGPL-2.1-or-later
   - name: flyway-core
-    version: 13.14.0
+    version: 13.15.0
     licenses: Apache-2.0
   - name: flyway-database-hsqldb
-    version: 13.14.0
+    version: 13.15.0
     licenses: Apache-2.0
   - name: glassfish-corba-omgapi
     version: 4.2.2
@@ -428,28 +428,28 @@ sbom:
     version: '2.23'
     licenses: Apache-2.0
   - name: jackson-bom
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-core
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-core-asl
     version: 1.9.13
     licenses: Apache-2.0
   - name: jackson-databind
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-dataformat-xml
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-dataformat-yaml
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-datatype-jdk8
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-datatype-jsr310
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jakarta.inject-api
     version: 2.0.1
@@ -746,7 +746,7 @@ sbom:
     version: 4.2.21.Final
     licenses: Apache-2.0
   - name: network
-    version: 0.34.0
+    version: 0.35.0
     licenses: ''
   - name: ognl
     version: 3.3.4
@@ -858,7 +858,7 @@ sbom:
     version: 45.21.0
     licenses: ''
   - name: selenium
-    version: 15.63.0
+    version: 15.64.0
     licenses: ''
   - name: selenium-api
     version: 4.55.0

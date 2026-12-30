@@ -6,13 +6,25 @@ weight: 1
 cascade:
   addon:
     id: exim
-    version: 0.22.0
+    version: 0.23.0
 ---
 
 # Changelog
 All notable changes to this add-on will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## [0.23.0] - 2026-12-30
+### Added
+- Allow to set the user in the Automation Framework import job, the requests are sent authenticated with the user.
+
+### Changed
+- Correct the capitalization of the PCAP/PCAPNG import menu item (Issue 2000).
+- Depends on newer version of the Automation Framework add-on.
+- Maintenance changes.
+
+### Fixed
+- Add the messages of the URLs import synchronously.
 
 ## [0.22.0] - 2026-08-12
 ### Added
@@ -173,6 +185,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - First release.
 
+[0.23.0]: https://github.com/zaproxy/zap-extensions/releases/exim-v0.23.0
 [0.22.0]: https://github.com/zaproxy/zap-extensions/releases/exim-v0.22.0
 [0.21.0]: https://github.com/zaproxy/zap-extensions/releases/exim-v0.21.0
 [0.20.0]: https://github.com/zaproxy/zap-extensions/releases/exim-v0.20.0

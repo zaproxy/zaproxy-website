@@ -15,7 +15,27 @@ project's CVE records](https://httpd.apache.org/security/) when the add-on is bu
 Versions marked as assumed to be affected were listed by the project as only possibly affected.
 
 
-Last updated: 2026-11-18. Vulnerabilities listed: 290.
+Last updated: 2026-12-23. Vulnerabilities listed: 304.
+
+## CVE-2026-137827 (Critical) {#cve-2026-137827}
+
+**mod_http2 RCE via host name lookups**
+
+
+Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as "Require host" or "HostnameLookups On") are affected. All releases of mod_http2...
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.17 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-137827>
+* <https://httpd.apache.org/security/json/CVE-2026-137827.json>
 
 ## CVE-2026-119618 (Critical) {#cve-2026-119618}
 
@@ -176,6 +196,86 @@ References:
 * <https://httpd.apache.org/security/vulnerabilities_13.html#CVE-2002-0061>
 * <https://nvd.nist.gov/vuln/detail/CVE-2002-0061>
 * <https://httpd.apache.org/security/json/CVE-2002-0061.json>
+
+## CVE-2026-121991 (High) {#cve-2026-121991}
+
+**mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient**
+
+
+Use after free in mod_ssl in Apache HTTP Server 2.4.26 through 2.4.71 allows a remote unauthenticated attacker to crash a child process, or to have an unverified client certificate accepted for the connection and so bypass access control based on the certificate's identity, via a client certificate sent after the HTTP/1.1 request that triggered a TLS 1.2 renegotiation or TLS 1.3 post-handshake authentication for a per-directory SSLVerifyClient has completed.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.26 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-121991>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-121991>
+* <https://httpd.apache.org/security/json/CVE-2026-121991.json>
+
+## CVE-2026-130807 (High) {#cve-2026-130807}
+
+**mod_ssl UAF in connection shutdown with HTTP/2**
+
+
+Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.17 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-130807>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-130807>
+* <https://httpd.apache.org/security/json/CVE-2026-130807.json>
+
+## CVE-2026-138782 (High) {#cve-2026-138782}
+
+**mod_http2 method pseudo-header NULL pointer dereference**
+
+
+NULL pointer dereference in mod_http2 in Apache HTTP Server 2.4.47 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process crash) via an HTTP/2 request whose :method pseudo-header field exceeds LimitRequestLine and is not the first field of the header block. GitHub releases of mod_http2 from v1.15.17 through v2.0.42 are vulnerable to this issue.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.47 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-138782>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-138782>
+* <https://httpd.apache.org/security/json/CVE-2026-138782.json>
+
+## CVE-2026-141404 (High) {#cve-2026-141404}
+
+**mod_http2 assertion in stream setup**
+
+
+Reachable assertion in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process abort, dropping concurrent connections) via a crafted HTTP/2 connection that sends DATA for a stream reset after the client's own GOAWAY. GitHub releases of mod_http2 from v2.0.8 through v2.0.42 are vulnerable to this issue.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.55 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-141404>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-141404>
+* <https://httpd.apache.org/security/json/CVE-2026-141404.json>
 
 ## CVE-2026-106023 (High) {#cve-2026-106023}
 
@@ -1476,6 +1576,86 @@ References:
 * <https://httpd.apache.org/security/vulnerabilities_13.html#CVE-1999-1199>
 * <https://nvd.nist.gov/vuln/detail/CVE-1999-1199>
 * <https://httpd.apache.org/security/json/CVE-1999-1199.json>
+
+## CVE-2026-106165 (Medium) {#cve-2026-106165}
+
+**mod_ssl HTTP/2 per-location authentication bypass**
+
+
+Race condition in mod_ssl in Apache HTTP Server 2.4.23 through 2.4.71 allows an unauthenticated client to bypass a per-directory or per-location SSLVerifyClient require setting, or cause a denial of service, via concurrent HTTP/2 requests on a single TLS 1.2 connection.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.23 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-106165>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-106165>
+* <https://httpd.apache.org/security/json/CVE-2026-106165.json>
+
+## CVE-2026-128881 (Medium) {#cve-2026-128881}
+
+**mod_authn_socache race conditions**
+
+
+A race condition in the socache retrieval path of mod_authn_socache in Apache HTTP Server 2.4.x through 2.4.71 on all platforms allows an unauthenticated client to crash worker processes, and probabilistically bypass Basic/Digest authentication to protected resources, via concurrent requests that are not serialised against cache stores to the non-thread-safe shmcb or dbm socache providers.
+
+
+|                    |                                |
+|--------------------|--------------------------------|
+| Published:         | 2026-12-09                     |
+| Affected versions: | 2.4.0 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-128881>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-128881>
+* <https://httpd.apache.org/security/json/CVE-2026-128881.json>
+
+## CVE-2026-136280 (Medium) {#cve-2026-136280}
+
+**event MPM defer_linger_chain UAF**
+
+
+Race condition in the event MPM of Apache Software Foundation Apache HTTP Server 2.4.28 through 2.4.71 allows an unauthenticated remote client to trigger a use after free and crash a child process via sustained keep-alive connections that are closed while all worker threads are busy.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.28 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-136280>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-136280>
+* <https://httpd.apache.org/security/json/CVE-2026-136280.json>
+
+## CVE-2026-137884 (Medium) {#cve-2026-137884}
+
+**mod_http2 mmap() use-after-free**
+
+
+Use after free (race condition on shared apr_mmap_t state) in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 on all platforms allows an unauthenticated client to cause a denial of service (child process crash) via crafted HTTP/2 requests for content produced by an output filter such as mod_include, when EnableMMAP is on and H2CopyFiles is off.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.55 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137884>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-137884>
+* <https://httpd.apache.org/security/json/CVE-2026-137884.json>
 
 ## CVE-2026-42528 (Medium) {#cve-2026-42528}
 
@@ -3276,6 +3456,106 @@ References:
 * <https://httpd.apache.org/security/vulnerabilities_13.html#CVE-2000-1206>
 * <https://nvd.nist.gov/vuln/detail/CVE-2000-1206>
 * <https://httpd.apache.org/security/json/CVE-2000-1206.json>
+
+## CVE-2026-130902 (Low) {#cve-2026-130902}
+
+**htcacheclean escalation of privileges**
+
+
+Race condition enabling link following in htcacheclean in Apache HTTP Server 2.4.71 and earlier on Unix platforms allows a local user with write access to the cache directory to delete files outside the cache directory if the htcacheclean process is run as root.
+
+
+|                    |                                |
+|--------------------|--------------------------------|
+| Published:         | 2026-12-09                     |
+| Affected versions: | 2.4.0 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-130902>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-130902>
+* <https://httpd.apache.org/security/json/CVE-2026-130902.json>
+
+## CVE-2026-135118 (Low) {#cve-2026-135118}
+
+**mod_authnz_ldap incorrect authorization with "AuthLDAPCompareDNOnServer ON" and "Require ldap-dn"**
+
+
+Incorrect authorization vulnerability in Apache HTTP Server's mod_authnz_ldap with both of "AuthLDAPCompareDNOnServer ON" and "Require ldap-dn" configured.
+
+
+|                    |                                |
+|--------------------|--------------------------------|
+| Published:         | 2026-12-09                     |
+| Affected versions: | 2.4.0 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-135118>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-135118>
+* <https://httpd.apache.org/security/json/CVE-2026-135118.json>
+
+## CVE-2026-138785 (Low) {#cve-2026-138785}
+
+**mod_http2 race condition in allocator**
+
+
+Race condition in the mod_http2 worker pool in Apache HTTP Server 2.4.55 through 2.4.71 allows a remote client to cause a denial of service (memory corruption and child process crash) via HTTP/2 request bursts timed to coincide with idle worker thread exit. GitHub releases of mod_http2 from v2.0.5 through v2.0.42 are affected.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.55 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-138785>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-138785>
+* <https://httpd.apache.org/security/json/CVE-2026-138785.json>
+
+## CVE-2026-140065 (Low) {#cve-2026-140065}
+
+**mod_ssl per-directory SSLVerifyDepth bypass**
+
+
+Improper certificate validation in mod_ssl in Apache HTTP Server 2.4.20 through 2.4.71 allows a client holding a certificate issued by a trusted CA to access a location restricted by a lower per-directory SSLVerifyDepth via a certificate chain longer than that depth allows.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.20 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-140065>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-140065>
+* <https://httpd.apache.org/security/json/CVE-2026-140065.json>
+
+## CVE-2026-58577 (Low) {#cve-2026-58577}
+
+**mod_http2 Use-After-Free in nghttp2 user_data**
+
+
+Incomplete cleanup in mod_http2 in Apache HTTP Server 2.4.58 through 2.4.71 leaves a stale reference to an HTTP/2 stream reset by the client before request processing starts.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| Published:         | 2026-12-09                      |
+| Affected versions: | 2.4.58 and later, before 2.4.72 |
+
+
+References:
+
+* <https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-58577>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-58577>
+* <https://httpd.apache.org/security/json/CVE-2026-58577.json>
 
 ## CVE-2026-109163 (Low) {#cve-2026-109163}
 

@@ -6,13 +6,20 @@ weight: 1
 cascade:
   addon:
     id: postman
-    version: 0.10.0
+    version: 0.11.0
 ---
 
 # Changelog
 All notable changes to this add-on will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## [0.11.0] - 2026-12-30
+### Added
+- Allow to set the user in the Automation Framework postman job, the requests are sent authenticated with the user.
+
+### Changed
+- Depends on newer version of the Automation Framework add-on.
 
 ## [0.10.0] - 2026-08-12
 ### Added
@@ -65,6 +72,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - First version.
 
+[0.11.0]: https://github.com/zaproxy/zap-extensions/releases/postman-v0.11.0
 [0.10.0]: https://github.com/zaproxy/zap-extensions/releases/postman-v0.10.0
 [0.9.0]: https://github.com/zaproxy/zap-extensions/releases/postman-v0.9.0
 [0.8.0]: https://github.com/zaproxy/zap-extensions/releases/postman-v0.8.0

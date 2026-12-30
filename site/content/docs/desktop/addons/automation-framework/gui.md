@@ -29,7 +29,12 @@ A toolbar provides the following buttons:
 * Add Test... - this launches the Add Test dialog to add a test to the current job
 * Remove Test... - this removes the selected test from the current job
 
-Below the toolbar, you can find a graphical representation of the plan which also shows the state of the plan when it is run.  
+The name of the file of the current plan, if it has one, is shown after the buttons, hover over it to see the full path.
+
+
+Below the toolbar, you can find a graphical representation of the plan
+which also shows the state of the plan when it is run.  
+
 You can edit any of the elements of the plan by double clicking on them.
 
 
@@ -37,6 +42,37 @@ You can also change the following general job options via the plan table:
 
 * Enabled - only jobs that are enabled will run.
 * Always Run - enabled jobs with this option will run even if the plan exits early.
+
+## Batch Tab
+
+The Automation tab has two sub-tabs, Plan, described above, and Batch. The Batch tab runs all, or just one, of the plans in a directory, for example the integration tests of an add-on.
+
+
+Browse for a directory, or type or paste its full path and press Enter, and its `.yaml` and `.yml` files are listed, in alphabetical order.
+The files are not checked until they are run, files with any other extension (for example `.yaml.disabled`) are not listed.
+The directory is remembered when it is chosen in the Batch tab, but not when it is shown by the `-autorundir` command line option.
+
+
+The toolbar provides the following buttons:
+
+* Run All - this runs all of the plans listed, one after the other
+* Run Selected - this runs just the plans selected
+* Stop - this stops the plan being run and the rest of the batch
+* New Session Per Plan On/Off - when on, a new ZAP session is started before each plan is run, so that no plan sees the data of an earlier one. The current session is discarded without being saved, so turn the option off if you want to keep it. The option is on by default. The setting is remembered.
+
+Each plan is loaded into the Plan tab when it is run, so you can see its progress there, replacing the plan that was shown. You are asked first if that plan has unsaved changes. While the batch is running the Run button of the Plan tab is disabled, and its Stop button stops the plan being run and the rest of the batch, the same as the Stop button of the Batch tab. The Batch tab only shows the status of each plan and a summary.
+
+
+The batch stops at the first plan that fails.
+A plan fails if it cannot be loaded or if it finishes with errors, which is the same as when run with the `-autorun` command line option, so warnings do not make a plan fail.
+Tests that should fail the plan need `onFail: 'error'`.
+The failed plan is selected, hover over its status to see the errors, which are also in the Output tab.
+
+
+The plans are run one after the other.
+If the New Session Per Plan option is on then each plan is run in a new session, otherwise they are all run in the same session.
+When run in the same session any contexts with the same name are replaced.
+In both cases any options set by one plan, using the `configs` environment parameter, remain set for the next.
 
 ## Output
 

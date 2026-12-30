@@ -6,13 +6,25 @@ weight: 1
 cascade:
   addon:
     id: authhelper
-    version: 0.45.0
+    version: 0.46.0
 ---
 
 # Changelog
 All notable changes to this add-on will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## [0.46.0] - 2026-12-30
+### Added
+- Diagnostics for AI Assisted Authentication, including screenshots of each page and action, and the LLM prompts and replies, which are added to the History tab when the diagnostics are imported.
+
+### Changed
+- AI Assisted Authentication now logs in with the generated script straight away, which checks that the script works and provides the session. If the script does not work the context is switched back to AI Assisted Authentication.
+- AI Assisted Authentication masks the username, in any case, shown in the page (URL query and fragment, title, text, and the fields' labels, placeholders, values and options, including URL-encoded) and in the errors of the actions before sending them to the LLM. The diagnostics record what was sent and received as it is.
+- AI Assisted Authentication starts a new conversation with the LLM for each authentication.
+
+### Fixed
+- The Authentication Report no longer reports "No successful logins" when the logins were successful on a domain other than the one of the context, for script based authentication, for example a third party domain used by the script.
 
 ## [0.45.0] - 2026-12-18
 ### Added
@@ -456,6 +468,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Added
 - Support of authentication request identification and configuration.
 
+[0.46.0]: https://github.com/zaproxy/zap-extensions/releases/authhelper-v0.46.0
 [0.45.0]: https://github.com/zaproxy/zap-extensions/releases/authhelper-v0.45.0
 [0.44.0]: https://github.com/zaproxy/zap-extensions/releases/authhelper-v0.44.0
 [0.43.0]: https://github.com/zaproxy/zap-extensions/releases/authhelper-v0.43.0

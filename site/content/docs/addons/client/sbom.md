@@ -8,10 +8,10 @@ aliases:
 cascade:
   addon:
     id: client
-    version: 0.36.0
+    version: 0.37.0
 sbom:
   format: CycloneDX
-  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/client-v0.36.0/bom.json
+  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/client-v0.37.0/bom.json
   components:
   - name: annotations
     version: 26.1.0
@@ -164,7 +164,7 @@ sbom:
     version: 6.0.10
     licenses: Apache-2.0
   - name: dev
-    version: 0.11.0
+    version: 0.12.0
     licenses: ''
   - name: error_prone_annotation
     version: 2.42.0
@@ -203,10 +203,10 @@ sbom:
     version: '3.7'
     licenses: Apache-2.0
   - name: flyway-core
-    version: 13.14.0
+    version: 13.15.0
     licenses: Apache-2.0
   - name: flyway-database-hsqldb
-    version: 13.14.0
+    version: 13.15.0
     licenses: Apache-2.0
   - name: glassfish-corba-omgapi
     version: 4.2.2
@@ -293,28 +293,28 @@ sbom:
     version: '2.23'
     licenses: Apache-2.0
   - name: jackson-bom
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-core
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-core-asl
     version: 1.9.13
     licenses: Apache-2.0
   - name: jackson-databind
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-dataformat-xml
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-dataformat-yaml
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-datatype-jdk8
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-datatype-jsr310
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: java-diff-utils
     version: '4.12'
@@ -470,7 +470,7 @@ sbom:
     version: 4.1.134.Final
     licenses: Apache-2.0
   - name: network
-    version: 0.34.0
+    version: 0.35.0
     licenses: ''
   - name: opentelemetry-api
     version: 1.68.0
@@ -548,7 +548,7 @@ sbom:
     version: 45.21.0
     licenses: ''
   - name: selenium
-    version: 15.63.0
+    version: 15.64.0
     licenses: ''
   - name: selenium-api
     version: 4.55.0

@@ -8,10 +8,10 @@ aliases:
 cascade:
   addon:
     id: commonlib
-    version: 1.45.0
+    version: 1.46.0
 sbom:
   format: CycloneDX
-  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/commonlib-v1.45.0/bom.json
+  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/commonlib-v1.46.0/bom.json
   components:
   - name: apiguardian-api
     version: 1.1.2
@@ -53,10 +53,10 @@ sbom:
     version: 1.24.0
     licenses: Apache-2.0
   - name: byte-buddy
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: byte-buddy-agent
-    version: 1.17.7
+    version: 1.18.17
     licenses: Apache-2.0
   - name: caffeine
     version: 3.0.5
@@ -182,28 +182,28 @@ sbom:
     version: '2.23'
     licenses: Apache-2.0
   - name: jackson-bom
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-core
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-core-asl
     version: 1.9.13
     licenses: Apache-2.0
   - name: jackson-databind
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-dataformat-xml
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-dataformat-yaml
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-datatype-jdk8
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-datatype-jsr310
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: java-diff-utils
     version: '4.12'
@@ -281,10 +281,10 @@ sbom:
     version: 1.18.48
     licenses: MIT
   - name: mockito-core
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: mockito-junit-jupiter
-    version: 5.24.0
+    version: 5.25.0
     licenses: MIT
   - name: nanohttpd
     version: 2.3.1
@@ -335,11 +335,8 @@ sbom:
     version: 4.1.134.Final
     licenses: Apache-2.0
   - name: network
-    version: 0.34.0
+    version: 0.35.0
     licenses: ''
-  - name: objenesis
-    version: '3.3'
-    licenses: Apache-2.0
   - name: opentest4j
     version: 1.3.0
     licenses: Apache-2.0
