@@ -29,11 +29,12 @@ The framework supports:
 
 * [environment](/docs/desktop/addons/automation-framework/environment/) - which defines all of the applications the plan can act on
 * [authentication](/docs/getting-further/authentication/authentication-methods/) - all of the authentication mechanisms supported by ZAP, including:
+  * [AI assisted](/docs/desktop/addons/authentication-helper/ai-auth/#automation-framework) authentication, which uses an LLM configured via the [LLM Support](/docs/desktop/addons/llm-support/) add-on
   * [browser](/docs/desktop/addons/authentication-helper/browser-auth/#automation-framework) authentication
   * [client](/docs/desktop/addons/authentication-helper/client-script/#automation-framework) script authentication
-  * [oauth2](/docs/desktop/addons/authentication-helper/oauth2-auth/) authentication
+  * [oauth2](/docs/desktop/addons/authentication-helper/oauth2-auth/#automation-framework) authentication
 * [session management](/docs/getting-further/authentication/session-handling/) - all of the session management mechanisms supported by ZAP, including
-  * [autodetect](/docs/desktop/addons/authentication-helper/) session management and verification
+  * [autodetect](/docs/desktop/addons/authentication-helper/autodetect-session/) session management and verification
   * [headers](/docs/desktop/addons/authentication-helper/session-header/#automation-framework) session management
 * [Job Tests](/docs/desktop/addons/automation-framework/tests/) - which can be used to validate the outcome of jobs
 
@@ -44,6 +45,7 @@ The full set of jobs currently supported by the framework and other add-ons are:
 * [activeScan-policy](/docs/desktop/addons/automation-framework/job-ascanpolicy/) - defines an active scan policy
 * [alertFilter](/docs/desktop/addons/alert-filters/automation/) - alert filter configuration, provided with the [Alert Filters](/docs/desktop/addons/alert-filters/) add-on
 * [delay](/docs/desktop/addons/automation-framework/job-delay/) - waits for a specified time or until a condition is met
+* [diagnostics](/docs/desktop/addons/authentication-helper/automation/#job-diagnostics) - records authentication diagnostics, provided with the [Authentication Helper](/docs/desktop/addons/authentication-helper/) add-on
 * [exitStatus](/docs/desktop/addons/automation-framework/job-exitstatus/) - sets ZAP's exit code based on scan results
 * [export](/docs/desktop/addons/import-export/automation/) - allows you to export messages and the Sites Tree, provided with the [Import/Export](/docs/desktop/addons/import-export/) add-on
 * [graphql](/docs/desktop/addons/graphql-support/automation/) - GraphQL schema import, provided with the [GraphQL](/docs/desktop/addons/graphql-support/) add-on
@@ -53,6 +55,7 @@ The full set of jobs currently supported by the framework and other add-ons are:
 * [mcp-config](/docs/desktop/addons/mcp-integration/mcp-automation-config/) - configures the MCP server, provided with the [MCP Integration](/docs/desktop/addons/mcp-integration/) add-on
 * [mcp-import](/docs/desktop/addons/mcp-integration/mcp-automation-import/) - imports an external MCP server, provided with the [MCP Integration](/docs/desktop/addons/mcp-integration/) add-on
 * [openapi](/docs/desktop/addons/openapi-support/automation/) - OpenAPI definition import, provided with the [OpenAPI](/docs/desktop/addons/openapi-support/) add-on
+* [params](/docs/desktop/addons/parameters-add-on/automation/) - provides parameter data to other jobs, provided with the [Params](/docs/desktop/addons/parameters-add-on/) add-on
 * [passiveScan-config](/docs/desktop/addons/automation-framework/job-pscanconf/) - passive scan configuration
 * [passiveScan-wait](/docs/desktop/addons/automation-framework/job-pscanwait/) - waits for the passive scanner to finish processing the current queue
 * [postman](/docs/desktop/addons/postman-support/automation/) - Postman definition import, provided with the [Postman](/docs/desktop/addons/postman-support/) add-on
@@ -66,14 +69,14 @@ The full set of jobs currently supported by the framework and other add-ons are:
 * [soap](/docs/desktop/addons/soap-support/automation/) - SOAP WSDL import, provided with the [SOAP](/docs/desktop/addons/soap-support/) add-on
 * [spider](/docs/desktop/addons/automation-framework/job-spider/) - runs the traditional spider, provided with the [Spider](/docs/desktop/addons/spider/) add-on
 * [spiderAjax](/docs/desktop/addons/ajax-spider/automation/) - runs the ajax spider, provided with the [Ajax Spider](/docs/desktop/addons/ajax-spider/) add-on
-* [spiderClient](/docs/desktop/addons/client-side-integration/automation/) - allows you to run the client spider
+* [spiderClient](/docs/desktop/addons/client-side-integration/automation/) - allows you to run the client spider, provided with the [Client Side Integration](/docs/desktop/addons/client-side-integration/) add-on
 
 For details of future changes planned see the [tracker issue](https://github.com/zaproxy/zaproxy/issues/6461).
 
 ### Updating Add-ons
 
 The [addOns](/docs/desktop/addons/automation-framework/job-addons/) job has been found to cause
-problems when updating add-ons which are defined in the current plan. This job has been depreciated and no longer does anything.
+problems when updating add-ons which are defined in the current plan. This job has been deprecated and no longer does anything.
 
 You can use the standard ZAP [command line](/docs/desktop/cmdline/) options with the AF `-autorun` option:
 
