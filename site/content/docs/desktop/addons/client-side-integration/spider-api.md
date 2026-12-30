@@ -2,7 +2,7 @@
 # This page was generated from the add-on.
 title: Client Side Integration - Client Spider API
 type: userguide
-weight: 4
+weight: 5
 ---
 
 # Client Side Integration - Client Spider API

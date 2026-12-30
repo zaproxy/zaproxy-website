@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: automation
-    version: 0.62.0
+    version: 0.63.0
 ---
 
 # Automation Framework
@@ -22,6 +22,7 @@ It provides the following command line options:
 * -autogenmax \<filename\> Generate template automation file with all parameters.
 * -autogenconf \<filename\> Generate template automation file using the current configuration.
 * -autocheck \<source\> Check the specified automation plan in the file or from the URL.
+* -autorundir \<dir\> Run all of the automation plans (the `.yaml` and `.yml` files) in the directory. A new session is started before each plan is run.
 
 ### Exit Codes {#exit-codes}
 
@@ -33,6 +34,13 @@ If the `-autorun` option is used with the ZAP `-cmd` option then the ZAP exit va
 
 These values can be overridden by the [exitStatus](/docs/desktop/addons/automation-framework/job-exitstatus/) job.  
 Whether the plan completed after encountering errors or warnings will depend on the settings used in the [environment](/docs/desktop/addons/automation-framework/environment/).
+
+
+The `-autorundir` option runs all of the plans in the directory, in alphabetical order, even if some of them fail, and then writes a summary of the plans to the standard output.
+When ZAP is started in desktop mode the plans are instead run through the Batch tab, without changing the directory saved for the tab.
+The exit value is set to 1 if any of the plans failed, that is it could not be loaded or it reported one or more errors, 2 if none failed but any reported warnings, and 0 otherwise.
+It is also 1 if the directory does not exist or has no plans.
+The [exitStatus](/docs/desktop/addons/automation-framework/job-exitstatus/) job does not change the exit value when this option is used.
 
 ### Usage {#usage}
 

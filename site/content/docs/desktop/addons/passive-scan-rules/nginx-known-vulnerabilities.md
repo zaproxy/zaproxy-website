@@ -15,9 +15,9 @@ security advisories](https://nginx.org/en/security_advisories.html) and CVE reco
 Ranges marked as assumed apply to nginx on Windows only, which the version disclosed does not rule out.
 
 
-Last updated: 2026-11-18. Vulnerabilities listed: 77.
+Last updated: 2026-12-28. Vulnerabilities listed: 84.
 
-## CVE-2026-113425 (High) {#cve-2026-113425}
+## CVE-2026-113425 (Critical) {#cve-2026-113425}
 
 **Use-after-free in mail proxy module**
 
@@ -38,6 +38,291 @@ References:
 * <https://nginx.org/en/security_advisories.html>
 * <https://www.cve.org/CVERecord?id=CVE-2026-113425>
 * <https://nvd.nist.gov/vuln/detail/CVE-2026-113425>
+
+## CVE-2026-121810 (Critical) {#cve-2026-121810}
+
+**Use-after-free in HTTP/3**
+
+
+Description: This issue affects NGINX Plus and NGINX Open Source configurations that use HTTP/3. A remote, unauthenticated attacker can cause a use-after-free condition in the NGINX worker process, leading to a restart. Exploitation also depends on conditions beyond the attacker’s control. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 9.2                                                             |
+| Published:         | 2026-11-18                                                      |
+| Affected versions: | 1.25.0 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163927>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-121810>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-121810>
+
+## CVE-2026-123007 (Critical) {#cve-2026-123007}
+
+**Memory corruption in HTTP/2 flow control**
+
+
+This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+
+
+|                    |                                                                |
+|--------------------|----------------------------------------------------------------|
+| CVSS score:        | 9.2                                                            |
+| Published:         | 2026-11-18                                                     |
+| Affected versions: | 1.9.5 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163926>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-123007>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-123007>
+
+## CVE-2026-123633 (Critical) {#cve-2026-123633}
+
+**Use-after-free in HTTP/2**
+
+
+When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on worker_connections. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 9.2                                                             |
+| Published:         | 2026-11-18                                                      |
+| Affected versions: | 1.19.7 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163928>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-123633>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-123633>
+
+## CVE-2026-123634 (Critical) {#cve-2026-123634}
+
+**Use-after-free during response processing in resolver**
+
+
+This issue occurs when NGINX Plus or NGINX Open Source is configured as a proxy, the proxied server name includes variables, and a Server Side Includes (SSI) or mirror directive sends a subrequest to a location that resolves the same server name. Under these conditions, a specially crafted HTTP request may cause a use-after-free condition in a worker process. An attacker may also be able to execute code if Address Space Layout Randomization (ASLR) is disabled or the attacker can bypass ASLR.
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 9.2                                                             |
+| Published:         | 2026-11-18                                                      |
+| Affected versions: | 0.6.18 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163925>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-123634>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-123634>
+
+## CVE-2026-15176 (Critical) {#cve-2026-15176}
+
+**Buffer overflow when using alias with rewrite**
+
+
+A vulnerability exists in NGINX Plus and NGINX Open Source when a location is configured that uses the alias directive together with rewrite and a set or return directive referencing the $request_filename variable. Alternatively, the same result could be achieved when the $request_filename variable is used in an access log format directive. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending crafted HTTP requests. This may cause a heap...
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 9.2                                                             |
+| Published:         | 2026-10-14                                                      |
+| Affected versions: | 0.1.29 and later, before 1.30.6 1.31.0 and later, before 1.31.7 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000162416>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-15176>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-15176>
+
+## CVE-2026-93479 (Critical) {#cve-2026-93479}
+
+**Buffer overflow in script evaluation**
+
+
+A vulnerability exists in NGINX Plus and NGINX Open Source when a map directive uses regex matching and the root directive or access log format references the map's regex capture variables before referencing the map output variable. Alternatively, the same result could be achieved by using a non-cacheable variable in a string expression under certain conditions. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending crafted HTTP requests....
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 9.2                                                             |
+| Published:         | 2026-10-14                                                      |
+| Affected versions: | 1.30.0 and later, before 1.30.6 1.31.2 and later, before 1.31.7 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000162607>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-93479>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-93479>
+
+## CVE-2026-97205 (Critical) {#cve-2026-97205}
+
+**Use-after-free when using asynchronous file I/O (AIO)**
+
+
+NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_core_module module. When asynchronous file I/O (AIO) is enabled in certain configurations, processing a Server Side Includes (SSI) page containing “include virtual” commands may trigger a Use-After-Free (UAF) in the NGINX worker process. This may cause memory corruption or a worker process crash. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can...
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 9.2                                                             |
+| Published:         | 2026-10-14                                                      |
+| Affected versions: | 0.8.11 and later, before 1.30.6 1.31.0 and later, before 1.31.7 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000162608>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-97205>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-97205>
+
+## CVE-2026-42533 (Critical) {#cve-2026-42533}
+
+**Buffer overflow when using map and regex**
+
+
+A vulnerability exists in NGINX Plus and NGINX Open Source when a map directive uses regex matching and a string expression references the map's regex capture variables before referencing the map output variable. Alternatively, the same result could be achieved by using a non-cacheable variable in a string expression under certain conditions. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending crafted HTTP requests. This may cause a...
+
+
+|                    |                                                                |
+|--------------------|----------------------------------------------------------------|
+| CVSS score:        | 9.2                                                            |
+| Published:         | 2026-07-15                                                     |
+| Affected versions: | 0.9.6 and later, before 1.30.4 1.31.0 and later, before 1.31.3 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000162097>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-42533>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-42533>
+
+## CVE-2026-42055 (Critical) {#cve-2026-42055}
+
+**Buffer overflow in the ngx_http_proxy_v2_module and ngx_http_grpc_module**
+
+
+NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_proxy_v2_module and ngx_http_grpc_module modules. This vulnerability exists when the proxy_http_version to 2 or grpc_pass directives are used to proxy HTTP/2 traffic, the ignore_invalid_headers directive is set to off, and the large_client_header_buffers directive size is larger than 2 megabytes. A remote, unauthenticated attacker, along with conditions beyond their control, could send large headers while creating an upstream...
+
+
+|                    |                                                                  |
+|--------------------|------------------------------------------------------------------|
+| CVSS score:        | 9.2                                                              |
+| Published:         | 2026-06-17                                                       |
+| Affected versions: | 1.13.10 and later, before 1.30.3 1.31.0 and later, before 1.31.2 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000161584>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-42055>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-42055>
+
+## CVE-2026-42530 (Critical) {#cve-2026-42530}
+
+**Use-after-free in HTTP/3**
+
+
+NGINX Open Source has a vulnerability in the ngx_http_v3_module module. When NGINX Open Source is configured to use the HTTP/3 QUIC module, a remote unauthenticated attacker along with conditions beyond their control can use a specially crafted HTTP/3 session to reopen a QPACK encoder stream. This may cause a Use-after-Free in the NGINX worker process leading to a restart. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the...
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| CVSS score:        | 9.2                             |
+| Published:         | 2026-06-17                      |
+| Affected versions: | 1.31.0 and later, before 1.31.2 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000161616>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-42530>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-42530>
+
+## CVE-2026-9256 (Critical) {#cve-2026-9256}
+
+**Buffer overflow in the ngx_http_rewrite_module**
+
+
+NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_rewrite_module module. This vulnerability exists when a rewrite directive uses a regex pattern with distinct, overlapping Perl-Compatible Regular Expression (PCRE) captures (for example, \^/((.))$) and a replacement string that references multiple such captures (for example, $1$2) in a redirect or arguments context. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending...
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 9.2                                                             |
+| Published:         | 2026-05-22                                                      |
+| Affected versions: | 0.1.17 and later, before 1.30.2 1.31.0 and later, before 1.31.1 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000161377>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-9256>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-9256>
+
+## CVE-2026-42945 (Critical) {#cve-2026-42945}
+
+**Buffer overflow in the ngx_http_rewrite_module**
+
+
+NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_rewrite_module module. This vulnerability exists when the rewrite directive is followed by a rewrite, if, or set directive and an unnamed Perl-Compatible Regular Expression (PCRE) capture (for example, $1, $2) with a replacement string that includes a question mark (?). An unauthenticated attacker along with conditions beyond its control can exploit this vulnerability by sending crafted HTTP requests. This may cause a heap...
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| CVSS score:        | 9.2                             |
+| Published:         | 2026-05-13                      |
+| Affected versions: | 0.6.27 and later, before 1.30.1 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000161019>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-42945>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-42945>
+
+## CVE-2009-3555 (Critical) {#cve-2009-3555}
+
+**The renegotiation vulnerability in SSL protocol**
+
+
+The TLS protocol, and the SSL protocol 3.0 and possibly earlier, as used in Microsoft Internet Information Services (IIS) 7.0, mod_ssl in the Apache HTTP Server 2.2.14 and earlier, OpenSSL before 0.9.8l, GnuTLS 2.8.5 and earlier, Mozilla Network Security Services (NSS) 3.12.4 and earlier, multiple Cisco products, and other products, does not properly associate renegotiation handshakes with an existing connection, which allows man-in-the-middle attackers to insert data into HTTPS sessions, and...
+
+
+|                    |                                                               |
+|--------------------|---------------------------------------------------------------|
+| CVSS score:        | 9.8                                                           |
+| Published:         | 2009-11-09                                                    |
+| Affected versions: | 0.1.0 and later, before 0.7.64 0.8.0 and later, before 0.8.23 |
+
+
+References:
+
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2009-3555>
+* <https://nvd.nist.gov/vuln/detail/CVE-2009-3555>
 
 ## CVE-2026-118899 (High) {#cve-2026-118899}
 
@@ -61,71 +346,203 @@ References:
 * <https://www.cve.org/CVERecord?id=CVE-2026-118899>
 * <https://nvd.nist.gov/vuln/detail/CVE-2026-118899>
 
-## CVE-2026-123007 (High) {#cve-2026-123007}
+## CVE-2026-97629 (High) {#cve-2026-97629}
 
-**Memory corruption in HTTP/2 flow control**
-
-
-This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+**Session forgery when using TLS session tickets**
 
 
-|                    |                                                                |
-|--------------------|----------------------------------------------------------------|
-| CVSS score:        | 9.2                                                            |
-| Published:         | 2026-11-18                                                     |
-| Affected versions: | 1.9.5 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
+Description When NGINX Plus or NGINX Open Source is configured with ssl_session_cache
 
 
-References:
-
-* <https://my.f5.com/manage/s/article/K000163926>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-123007>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-123007>
-
-## CVE-2026-42533 (High) {#cve-2026-42533}
-
-**Buffer overflow when using map and regex**
-
-
-A vulnerability exists in NGINX Plus and NGINX Open Source when a map directive uses regex matching and a string expression references the map's regex capture variables before referencing the map output variable. Alternatively, the same result could be achieved by using a non-cacheable variable in a string expression under certain conditions. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending crafted HTTP requests. This may cause a...
-
-
-|                    |                                                                |
-|--------------------|----------------------------------------------------------------|
-| CVSS score:        | 9.2                                                            |
-| Published:         | 2026-07-15                                                     |
-| Affected versions: | 0.9.6 and later, before 1.30.4 1.31.0 and later, before 1.31.3 |
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 8.3                                                             |
+| Published:         | 2026-10-14                                                      |
+| Affected versions: | 1.23.2 and later, before 1.30.6 1.31.0 and later, before 1.31.7 |
 
 
 References:
 
-* <https://my.f5.com/manage/s/article/K000162097>
+* <https://my.f5.com/manage/s/article/K000162606>
 * <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-42533>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-42533>
+* <https://www.cve.org/CVERecord?id=CVE-2026-97629>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-97629>
 
-## CVE-2026-42530 (High) {#cve-2026-42530}
+## CVE-2026-56434 (High) {#cve-2026-56434}
 
-**Use-after-free in HTTP/3**
+**Use-after-free when using ngx_http_ssi_module**
 
 
-NGINX Open Source has a vulnerability in the ngx_http_v3_module module. When NGINX Open Source is configured to use the HTTP/3 QUIC module, a remote unauthenticated attacker along with conditions beyond their control can use a specially crafted HTTP/3 session to reopen a QPACK encoder stream. This may cause a Use-after-Free in the NGINX worker process leading to a restart. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the...
+NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_ssi_module module. This vulnerability may exist when the Server-Side Includes (SSI), proxy_pass, and proxy_buffering off directives are configured. With this configuration, an unauthenticated attacker with man-in-the-middle (MITM) ability to control responses from an upstream server may be able to cause a use-after-free in the NGINX worker process. This issue may lead to limited modification of memory or a restart of the NGINX...
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 8.3                                                             |
+| Published:         | 2026-07-15                                                      |
+| Affected versions: | 0.8.11 and later, before 1.30.4 1.31.0 and later, before 1.31.3 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000162098>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-56434>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-56434>
+
+## CVE-2026-60005 (High) {#cve-2026-60005}
+
+**Memory disclosure when using ngx_http_slice_module**
+
+
+NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_slice_module module. When the slice directive and unnamed regex captures are configured or when a background cache update happens, unauthenticated attackers can send requests that may cause uninitialized memory access in the NGINX worker process, leading to limited disclosure of memory or a restart.
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 8.8                                                             |
+| Published:         | 2026-07-15                                                      |
+| Affected versions: | 1.15.8 and later, before 1.30.4 1.31.0 and later, before 1.31.3 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000162100>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-60005>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-60005>
+
+## CVE-2026-42946 (High) {#cve-2026-42946}
+
+**Buffer overread in the ngx_http_scgi_module and ngx_http_uwsgi_module**
+
+
+A vulnerability exists in the ngx_http_scgi_module and ngx_http_uwsgi_module modules that may result in excessive memory allocation or an over-read of data. When scgi_pass or uwsgi_pass is configured, an unauthenticated attacker with man-in-the-middle (MITM) ability to control responses from an upstream server may be able to read the memory of the NGINX worker process or restart it. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
 
 
 |                    |                                 |
 |--------------------|---------------------------------|
-| CVSS score:        | 9.2                             |
-| Published:         | 2026-06-17                      |
-| Affected versions: | 1.31.0 and later, before 1.31.2 |
+| CVSS score:        | 8.3                             |
+| Published:         | 2026-05-13                      |
+| Affected versions: | 0.8.42 and later, before 1.30.1 |
 
 
 References:
 
-* <https://my.f5.com/manage/s/article/K000161616>
+* <https://my.f5.com/manage/s/article/K000161027>
 * <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-42530>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-42530>
+* <https://www.cve.org/CVERecord?id=CVE-2026-42946>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-42946>
+
+## CVE-2026-27651 (High) {#cve-2026-27651}
+
+**NULL pointer dereference while using CRAM-MD5 or APOP**
+
+
+When the ngx_mail_auth_http_module module is enabled on NGINX Plus or NGINX Open Source, undisclosed requests can cause worker processes to terminate. This issue may occur when (1) CRAM-MD5 or APOP authentication is enabled, and (2) the authentication server permits retry by returning the Auth-Wait response header. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 8.7                                                             |
+| Published:         | 2026-03-24                                                      |
+| Affected versions: | 0.5.15 and later, before 1.28.3 1.29.0 and later, before 1.29.7 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000160383>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-27651>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-27651>
+
+## CVE-2026-27654 (High) {#cve-2026-27654}
+
+**Buffer overflow in ngx_http_dav_module**
+
+
+NGINX Open Source and NGINX Plus have a vulnerability in the ngx_http_dav_module module that might allow an attacker to trigger a buffer overflow to the NGINX worker process; this vulnerability may result in termination of the NGINX worker process or modification of source or destination file names outside the document root. This issue affects NGINX Open Source and NGINX Plus when the configuration file uses DAV module MOVE or COPY methods, prefix location (nonregular expression location...
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 8.8                                                             |
+| Published:         | 2026-03-24                                                      |
+| Affected versions: | 0.5.13 and later, before 1.28.3 1.29.0 and later, before 1.29.7 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000160382>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-27654>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-27654>
+
+## CVE-2026-27784 (High) {#cve-2026-27784}
+
+**Buffer overflow in the ngx_http_mp4_module**
+
+
+The 32-bit implementation of NGINX Open Source has a vulnerability in the ngx_http_mp4_module module, which might allow an attacker to over-read or over-write NGINX worker memory resulting in its termination, using a specially crafted MP4 file. The issue only affects 32-bit NGINX Open Source if it is built with the ngx_http_mp4_module module and the mp4 directive is used in the configuration file. Additionally, the attack is possible only if an attacker can trigger the processing of a specially...
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 8.5                                                             |
+| Published:         | 2026-03-24                                                      |
+| Affected versions: | 1.1.19 and later, before 1.28.3 1.29.0 and later, before 1.29.7 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000160364>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-27784>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-27784>
+
+## CVE-2026-32647 (High) {#cve-2026-32647}
+
+**Buffer overflow in the ngx_http_mp4_module**
+
+
+NGINX Open Source and NGINX Plus have a vulnerability in the ngx_http_mp4_module module, which might allow an attacker to trigger a buffer over-read or over-write to the NGINX worker memory resulting in its termination or possibly code execution, using a specially crafted MP4 file. This issue affects NGINX Open Source and NGINX Plus if it is built with the ngx_http_mp4_module module and the mp4 directive is used in the configuration file. Additionally, the attack is possible only if an attacker...
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 8.5                                                             |
+| Published:         | 2026-03-24                                                      |
+| Affected versions: | 1.1.19 and later, before 1.28.3 1.29.0 and later, before 1.29.7 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000160366>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-32647>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-32647>
+
+## CVE-2026-1642 (High) {#cve-2026-1642}
+
+**SSL upstream injection**
+
+
+A vulnerability exists in NGINX OSS and NGINX Plus when configured to proxy to upstream Transport Layer Security (TLS) servers. An attacker with a man-in-the-middle (MITM) position on the upstream server side—along with conditions beyond the attacker's control—may be able to inject plain text data into the response from an upstream proxied server. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+
+
+|                    |                                                                |
+|--------------------|----------------------------------------------------------------|
+| CVSS score:        | 8.2                                                            |
+| Published:         | 2026-02-04                                                     |
+| Affected versions: | 1.3.0 and later, before 1.28.2 1.29.0 and later, before 1.29.5 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000159824>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-1642>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-1642>
 
 ## CVE-2024-24989 (High) {#cve-2024-24989}
 
@@ -170,6 +587,138 @@ References:
 * <https://nginx.org/en/security_advisories.html>
 * <https://www.cve.org/CVERecord?id=CVE-2024-24990>
 * <https://nvd.nist.gov/vuln/detail/CVE-2024-24990>
+
+## CVE-2022-41741 (High) {#cve-2022-41741}
+
+**Memory corruption in the ngx_http_mp4_module**
+
+
+NGINX Open Source before versions 1.23.2 and 1.22.1, NGINX Open Source Subscription before versions R2 P1 and R1 P1, and NGINX Plus before versions R27 P1 and R26 P1 have a vulnerability in the module ngx_http_mp4_module that might allow a local attacker to corrupt NGINX worker memory, resulting in its termination or potential other impact using a specially crafted audio or video file. The issue affects only NGINX products that are built with the ngx_http_mp4_module, when the mp4 directive is...
+
+
+|                    |                                                                                               |
+|--------------------|-----------------------------------------------------------------------------------------------|
+| CVSS score:        | 7.0                                                                                           |
+| Published:         | 2022-10-19                                                                                    |
+| Affected versions: | 1.0.7 and later, before 1.0.16 1.1.3 and later, before 1.22.1 1.23.0 and later, before 1.23.2 |
+
+
+References:
+
+* <https://mailman.nginx.org/pipermail/nginx-announce/2022/RBRRON6PYBJJM2XIAPQBFBVLR4Q6IHRA.html>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2022-41741>
+* <https://nvd.nist.gov/vuln/detail/CVE-2022-41741>
+
+## CVE-2022-41742 (High) {#cve-2022-41742}
+
+**Memory disclosure in the ngx_http_mp4_module**
+
+
+NGINX Open Source before versions 1.23.2 and 1.22.1, NGINX Open Source Subscription before versions R2 P1 and R1 P1, and NGINX Plus before versions R27 P1 and R26 P1 have a vulnerability in the module ngx_http_mp4_module that might allow a local attacker to cause a worker process crash, or might result in worker process memory disclosure by using a specially crafted audio or video file. The issue affects only NGINX products that are built with the module ngx_http_mp4_module, when the mp4...
+
+
+|                    |                                                                                               |
+|--------------------|-----------------------------------------------------------------------------------------------|
+| CVSS score:        | 7.1                                                                                           |
+| Published:         | 2022-10-19                                                                                    |
+| Affected versions: | 1.0.7 and later, before 1.0.16 1.1.3 and later, before 1.22.1 1.23.0 and later, before 1.23.2 |
+
+
+References:
+
+* <https://mailman.nginx.org/pipermail/nginx-announce/2022/RBRRON6PYBJJM2XIAPQBFBVLR4Q6IHRA.html>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2022-41742>
+* <https://nvd.nist.gov/vuln/detail/CVE-2022-41742>
+
+## CVE-2019-9511 (High) {#cve-2019-9511}
+
+**Excessive CPU usage in HTTP/2 with small window updates**
+
+
+Some HTTP/2 implementations are vulnerable to window size manipulation and stream prioritization manipulation, potentially leading to a denial of service. The attacker requests a large amount of data from a specified resource over multiple streams. They manipulate window size and stream priority to force the server to queue the data in 1-byte chunks. Depending on how efficiently this data is queued, this can consume excess CPU, memory, or both.
+
+
+|                    |                                                                |
+|--------------------|----------------------------------------------------------------|
+| CVSS score:        | 7.5                                                            |
+| Published:         | 2019-08-13                                                     |
+| Affected versions: | 1.9.5 and later, before 1.16.1 1.17.0 and later, before 1.17.3 |
+
+
+References:
+
+* <https://mailman.nginx.org/pipermail/nginx-announce/2019/000249.html>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2019-9511>
+* <https://nvd.nist.gov/vuln/detail/CVE-2019-9511>
+
+## CVE-2019-9513 (High) {#cve-2019-9513}
+
+**Excessive CPU usage in HTTP/2 with priority changes**
+
+
+Some HTTP/2 implementations are vulnerable to resource loops, potentially leading to a denial of service. The attacker creates multiple request streams and continually shuffles the priority of the streams in a way that causes substantial churn to the priority tree. This can consume excess CPU.
+
+
+|                    |                                                                |
+|--------------------|----------------------------------------------------------------|
+| CVSS score:        | 7.5                                                            |
+| Published:         | 2019-08-13                                                     |
+| Affected versions: | 1.9.5 and later, before 1.16.1 1.17.0 and later, before 1.17.3 |
+
+
+References:
+
+* <https://mailman.nginx.org/pipermail/nginx-announce/2019/000249.html>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2019-9513>
+* <https://nvd.nist.gov/vuln/detail/CVE-2019-9513>
+
+## CVE-2019-9516 (High) {#cve-2019-9516}
+
+**Excessive memory usage in HTTP/2 with zero length headers**
+
+
+Some HTTP/2 implementations are vulnerable to a header leak, potentially leading to a denial of service. The attacker sends a stream of headers with a 0-length header name and 0-length header value, optionally Huffman encoded into 1-byte or greater headers. Some implementations allocate memory for these headers and keep the allocation alive until the session dies. This can consume excess memory.
+
+
+|                    |                                                                |
+|--------------------|----------------------------------------------------------------|
+| CVSS score:        | 7.5                                                            |
+| Published:         | 2019-08-13                                                     |
+| Affected versions: | 1.9.5 and later, before 1.16.1 1.17.0 and later, before 1.17.3 |
+
+
+References:
+
+* <https://mailman.nginx.org/pipermail/nginx-announce/2019/000249.html>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2019-9516>
+* <https://nvd.nist.gov/vuln/detail/CVE-2019-9516>
+
+## CVE-2018-16845 (High) {#cve-2018-16845}
+
+**Memory disclosure in the ngx_http_mp4_module**
+
+
+nginx before versions 1.15.6, 1.14.1 has a vulnerability in the ngx_http_mp4_module, which might allow an attacker to cause infinite loop in a worker process, cause a worker process crash, or might result in worker process memory disclosure by using a specially crafted mp4 file. The issue only affects nginx if it is built with the ngx_http_mp4_module (the module is not built by default) and the .mp4. directive is used in the configuration file. Further, the attack is only possible if an attacker...
+
+
+|                    |                                                                                               |
+|--------------------|-----------------------------------------------------------------------------------------------|
+| CVSS score:        | 8.2                                                                                           |
+| Published:         | 2018-11-07                                                                                    |
+| Affected versions: | 1.0.7 and later, before 1.0.16 1.1.3 and later, before 1.14.1 1.15.0 and later, before 1.15.6 |
+
+
+References:
+
+* <https://mailman.nginx.org/pipermail/nginx-announce/2018/000221.html>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2018-16845>
+* <https://nvd.nist.gov/vuln/detail/CVE-2018-16845>
 
 ## CVE-2014-0088 (High) {#cve-2014-0088}
 
@@ -336,26 +885,6 @@ References:
 * <https://www.cve.org/CVERecord?id=CVE-2009-3896>
 * <https://nvd.nist.gov/vuln/detail/CVE-2009-3896>
 
-## CVE-2009-3555 (High) {#cve-2009-3555}
-
-**The renegotiation vulnerability in SSL protocol**
-
-
-The TLS protocol, and the SSL protocol 3.0 and possibly earlier, as used in Microsoft Internet Information Services (IIS) 7.0, mod_ssl in the Apache HTTP Server 2.2.14 and earlier, OpenSSL before 0.9.8l, GnuTLS 2.8.5 and earlier, Mozilla Network Security Services (NSS) 3.12.4 and earlier, multiple Cisco products, and other products, does not properly associate renegotiation handshakes with an existing connection, which allows man-in-the-middle attackers to insert data into HTTPS sessions, and...
-
-
-|                    |                                                               |
-|--------------------|---------------------------------------------------------------|
-| Published:         | 2009-11-09                                                    |
-| Affected versions: | 0.1.0 and later, before 0.7.64 0.8.0 and later, before 0.8.23 |
-
-
-References:
-
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2009-3555>
-* <https://nvd.nist.gov/vuln/detail/CVE-2009-3555>
-
 ## CVE-2009-2629 (High) {#cve-2009-2629}
 
 **Buffer underflow vulnerability**
@@ -391,6 +920,160 @@ References:
 * <http://www.coresecurity.com/content/filename-pseudonyms-vulnerabilities>
 * <https://nginx.org/en/security_advisories.html>
 
+## CVE-2026-137663 (Medium) {#cve-2026-137663}
+
+**Use-after-free when discarding request body**
+
+
+NGINX Plus or NGINX Open Source has a vulnerability when it is configured with a feature that issues subrequests (such as SSI, mirror, auth_request, or addition). A subrequest created while the request body is being discarded inherits the body-discard state. When that subrequest is finalized, it discards the body a second time and decrements the request reference count twice freeing the request while it is still in use. This vulnerability may allow a remote, unauthenticated attacker to cause a...
+
+
+|                    |                                                                  |
+|--------------------|------------------------------------------------------------------|
+| CVSS score:        | 6.9                                                              |
+| Published:         | 2026-12-09                                                       |
+| Affected versions: | 0.8.21 and later, before 1.30.9 1.31.0 and later, before 1.31.11 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163952>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-137663>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-137663>
+
+## CVE-2026-141128 (Medium) {#cve-2026-141128}
+
+**Segmentation fault in TLS 1.3 keepalive connections**
+
+
+NGINX Plus and NGINX Open Source have a vulnerability when configured with Transport Layer Security (TLS). During a TLS session, SSL_read() may need to write data, notably when processing TLS 1.3 post-handshake messages such as a client-initiated KeyUpdate that requires a server response. If the socket send buffer is full, SSL_read() returns SSL_ERROR_WANT_WRITE. NGINX then saves and substitutes the connection write handler. If the deferred write remains pending while the request finishes and...
+
+
+|                    |                                                                  |
+|--------------------|------------------------------------------------------------------|
+| CVSS score:        | 6.9                                                              |
+| Published:         | 2026-12-09                                                       |
+| Affected versions: | 1.13.0 and later, before 1.30.9 1.31.0 and later, before 1.31.11 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163953>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-141128>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-141128>
+
+## CVE-2026-141132 (Medium) {#cve-2026-141132}
+
+**Buffer overflow when using underscores_in_headers**
+
+
+This issue affects NGINX Plus or NGINX Open Source configurations that use the underscores_in_headers directive with proxying to FastCGI, uWsgi, or SCGI backends. With this configuration, a specially crafted request can result in memory buffer overflow. This vulnerability may allow a remote, unauthenticated attacker to cause the NGINX worker process to restart.
+
+
+|                    |                                                                  |
+|--------------------|------------------------------------------------------------------|
+| CVSS score:        | 6.9                                                              |
+| Published:         | 2026-12-09                                                       |
+| Affected versions: | 1.23.0 and later, before 1.30.9 1.31.0 and later, before 1.31.11 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163955>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-141132>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-141132>
+
+## CVE-2026-141133 (Medium) {#cve-2026-141133}
+
+**Memory disclosure via $document_root**
+
+
+When NGINX Plus or NGINX Open Source has the root or alias directives built from a variable that contains a null character, NGINX copies the resulting path with a routine that stops at the null while preserving the original length, leaving the remainder of the path buffer uninitialized but counted as part of the path. If $document_root is then exposed to the client, uninitialized worker process memory is disclosed.
+
+
+|                    |                                                                  |
+|--------------------|------------------------------------------------------------------|
+| CVSS score:        | 6.9                                                              |
+| Published:         | 2026-12-09                                                       |
+| Affected versions: | 0.7.44 and later, before 1.30.9 1.31.0 and later, before 1.31.11 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163956>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-141133>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-141133>
+
+## CVE-2026-141135 (Medium) {#cve-2026-141135}
+
+**Use-after-free in HTTP/3 with OCSP**
+
+
+This issue affects NGINX Plus and NGINX Open Source configurations that serve HTTP/3 over QUIC and enable Online Certificate Status Protocol (OCSP) stapling (ssl_stapling) or client-certificate OCSP validation (ssl_ocsp). When the Transport Layer Security (TLS) handshake requires an OCSP lookup, NGINX allocates an additional connection to contact the OCSP responder. However, the main QUIC connection is marked as eligible for reclamation immediately after it is created. If the worker is running...
+
+
+|                    |                                                                  |
+|--------------------|------------------------------------------------------------------|
+| CVSS score:        | 6.9                                                              |
+| Published:         | 2026-12-09                                                       |
+| Affected versions: | 1.25.0 and later, before 1.30.9 1.31.0 and later, before 1.31.11 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163957>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-141135>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-141135>
+
+## CVE-2026-141138 (Medium) {#cve-2026-141138}
+
+**Buffer overflow in the ngx_http_mp4_module**
+
+
+When NGINX Plus or NGINX Open Source is configured to serve files with the ngx_http_mp4_module module using the mp4 directive, a specially crafted MP4 file requested with a start or end argument can cause a worker process to write up to 8 bytes past the end of a heap-allocated buffer. The crafted file makes NGINX reload the buffer while it is still in use, after which a length field is misread, and an 8-byte value is written where only 4 bytes fit. Four of the overflowing bytes are always zero,...
+
+
+|                    |                                                                  |
+|--------------------|------------------------------------------------------------------|
+| CVSS score:        | 4.8                                                              |
+| Published:         | 2026-12-09                                                       |
+| Affected versions: | 1.21.4 and later, before 1.30.9 1.31.0 and later, before 1.31.11 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163958>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-141138>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-141138>
+
+## CVE-2026-132779 (Medium) {#cve-2026-132779}
+
+**Excessive CPU usage in TLS 1.3 with ssl_early_data**
+
+
+When NGINX Plus or NGINX Open Source is configured to use TLS 1.3 early data using the ssl_early_data on directive, an attacker can use a specially crafted TLS 1.3 connection to drive an NGINX worker into a tight loop in which it repeatedly retries the same send without ever making progress. The worker continues accepting new connections and handling existing ones, but one CPU core is pinned at 100%.
+
+
+|                    |                                                                  |
+|--------------------|------------------------------------------------------------------|
+| CVSS score:        | 6.9                                                              |
+| Published:         | 2026-11-23                                                       |
+| Affected versions: | 1.21.4 and later, before 1.30.8 1.31.0 and later, before 1.31.10 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163947>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-132779>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-132779>
+
 ## CVE-2026-120967 (Medium) {#cve-2026-120967}
 
 **SNI bypass when using client certificate validation in stream**
@@ -413,115 +1096,71 @@ References:
 * <https://www.cve.org/CVERecord?id=CVE-2026-120967>
 * <https://nvd.nist.gov/vuln/detail/CVE-2026-120967>
 
-## CVE-2026-121810 (Medium) {#cve-2026-121810}
+## CVE-2026-120993 (Medium) {#cve-2026-120993}
 
-**Use-after-free in HTTP/3**
+**NULL pointer dereference when using PROXY protocol version 2**
 
 
-Description: This issue affects NGINX Plus and NGINX Open Source configurations that use HTTP/3. A remote, unauthenticated attacker can cause a use-after-free condition in the NGINX worker process, leading to a restart. Exploitation also depends on conditions beyond the attacker’s control. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+When NGINX Plus or NGINX Open Source is configured to use the ngx_stream_ssl_module module with dynamic certificate loading and the ngx_stream_proxy_module module with the proxy_protocol v2 directive, an abbreviated SSL handshake can cause a worker process to terminate.
+
+
+|                    |                                 |
+|--------------------|---------------------------------|
+| CVSS score:        | 6.9                             |
+| Published:         | 2026-11-18                      |
+| Affected versions: | 1.31.4 and later, before 1.31.9 |
+
+
+References:
+
+* <https://my.f5.com/manage/s/article/K000163932>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2026-120993>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-120993>
+
+## CVE-2026-123640 (Medium) {#cve-2026-123640}
+
+**Insufficient validation in stream ssl_preread module**
+
+
+Description When NGINX Plus or NGINX Open Source is configured with the ngx_stream_ssl_preread_module module, a specially crafted ClientHello message from an unauthenticated attacker causes forged values of the ngx_stream_ssl_preread_module variables, affecting virtual server selection. In addition, it may also cause a disagreement with a proxied server terminating the SSL/TLS connection without Transport Layer Security (TLS) 1.3 support.
 
 
 |                    |                                                                 |
 |--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 9.2                                                             |
+| CVSS score:        | 6.9                                                             |
 | Published:         | 2026-11-18                                                      |
-| Affected versions: | 1.25.0 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
+| Affected versions: | 1.15.2 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
 
 
 References:
 
-* <https://my.f5.com/manage/s/article/K000163927>
+* <https://my.f5.com/manage/s/article/K000163935>
 * <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-121810>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-121810>
+* <https://www.cve.org/CVERecord?id=CVE-2026-123640>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-123640>
 
-## CVE-2026-123633 (Medium) {#cve-2026-123633}
+## CVE-2026-125283 (Medium) {#cve-2026-125283}
 
-**Use-after-free in HTTP/2**
-
-
-When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on worker_connections. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+**Buffer overflow when using alias with try_files**
 
 
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 9.2                                                             |
-| Published:         | 2026-11-18                                                      |
-| Affected versions: | 1.19.7 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
+When NGINX Plus or NGINX Open Source is configured to use the try_files and alias directives with a map variable, certain combinations of regular expression captures in map and try_files can cause a segmentation fault in an NGINX worker process.
+
+
+|                    |                                                                |
+|--------------------|----------------------------------------------------------------|
+| CVSS score:        | 6.9                                                            |
+| Published:         | 2026-11-18                                                     |
+| Affected versions: | 0.9.6 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
 
 
 References:
 
-* <https://my.f5.com/manage/s/article/K000163928>
+* <https://my.f5.com/manage/s/article/K000163933>
 * <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-123633>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-123633>
-
-## CVE-2026-123634 (Medium) {#cve-2026-123634}
-
-**Use-after-free during response processing in resolver**
-
-
-This issue occurs when NGINX Plus or NGINX Open Source is configured as a proxy, the proxied server name includes variables, and a Server Side Includes (SSI) or mirror directive sends a subrequest to a location that resolves the same server name. Under these conditions, a specially crafted HTTP request may cause a use-after-free condition in a worker process. An attacker may also be able to execute code if Address Space Layout Randomization (ASLR) is disabled or the attacker can bypass ASLR.
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 9.2                                                             |
-| Published:         | 2026-11-18                                                      |
-| Affected versions: | 0.6.18 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000163925>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-123634>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-123634>
-
-## CVE-2026-15176 (Medium) {#cve-2026-15176}
-
-**Buffer overflow when using alias with rewrite**
-
-
-A vulnerability exists in NGINX Plus and NGINX Open Source when a location is configured that uses the alias directive together with rewrite and a set or return directive referencing the $request_filename variable. Alternatively, the same result could be achieved when the $request_filename variable is used in an access log format directive. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending crafted HTTP requests. This may cause a heap...
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 9.2                                                             |
-| Published:         | 2026-10-14                                                      |
-| Affected versions: | 0.1.29 and later, before 1.30.6 1.31.0 and later, before 1.31.7 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000162416>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-15176>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-15176>
-
-## CVE-2026-93479 (Medium) {#cve-2026-93479}
-
-**Buffer overflow in script evaluation**
-
-
-A vulnerability exists in NGINX Plus and NGINX Open Source when a map directive uses regex matching and the root directive or access log format references the map's regex capture variables before referencing the map output variable. Alternatively, the same result could be achieved by using a non-cacheable variable in a string expression under certain conditions. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending crafted HTTP requests....
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 9.2                                                             |
-| Published:         | 2026-10-14                                                      |
-| Affected versions: | 1.30.0 and later, before 1.30.6 1.31.2 and later, before 1.31.7 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000162607>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-93479>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-93479>
+* <https://www.cve.org/CVERecord?id=CVE-2026-125283>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-125283>
 
 ## CVE-2026-95101 (Medium) {#cve-2026-95101}
 
@@ -545,50 +1184,6 @@ References:
 * <https://www.cve.org/CVERecord?id=CVE-2026-95101>
 * <https://nvd.nist.gov/vuln/detail/CVE-2026-95101>
 
-## CVE-2026-97205 (Medium) {#cve-2026-97205}
-
-**Use-after-free when using asynchronous file I/O (AIO)**
-
-
-NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_core_module module. When asynchronous file I/O (AIO) is enabled in certain configurations, processing a Server Side Includes (SSI) page containing “include virtual” commands may trigger a Use-After-Free (UAF) in the NGINX worker process. This may cause memory corruption or a worker process crash. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can...
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 9.2                                                             |
-| Published:         | 2026-10-14                                                      |
-| Affected versions: | 0.8.11 and later, before 1.30.6 1.31.0 and later, before 1.31.7 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000162608>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-97205>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-97205>
-
-## CVE-2026-97629 (Medium) {#cve-2026-97629}
-
-**Session forgery when using TLS session tickets**
-
-
-Description When NGINX Plus or NGINX Open Source is configured with ssl_session_cache
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 8.3                                                             |
-| Published:         | 2026-10-14                                                      |
-| Affected versions: | 1.23.2 and later, before 1.30.6 1.31.0 and later, before 1.31.7 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000162606>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-97629>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-97629>
-
 ## CVE-2026-90439 (Medium) {#cve-2026-90439}
 
 **Buffer overflow when using ngx_http_v3_module**
@@ -611,93 +1206,27 @@ References:
 * <https://www.cve.org/CVERecord?id=CVE-2026-90439>
 * <https://nvd.nist.gov/vuln/detail/CVE-2026-90439>
 
-## CVE-2026-56434 (Medium) {#cve-2026-56434}
+## CVE-2026-48142 (Medium) {#cve-2026-48142}
 
-**Use-after-free when using ngx_http_ssi_module**
-
-
-NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_ssi_module module. This vulnerability may exist when the Server-Side Includes (SSI), proxy_pass, and proxy_buffering off directives are configured. With this configuration, an unauthenticated attacker with man-in-the-middle (MITM) ability to control responses from an upstream server may be able to cause a use-after-free in the NGINX worker process. This issue may lead to limited modification of memory or a restart of the NGINX...
+**Buffer overread in the ngx_http_charset_module**
 
 
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 8.3                                                             |
-| Published:         | 2026-07-15                                                      |
-| Affected versions: | 0.8.11 and later, before 1.30.4 1.31.0 and later, before 1.31.3 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000162098>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-56434>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-56434>
-
-## CVE-2026-60005 (Medium) {#cve-2026-60005}
-
-**Memory disclosure when using ngx_http_slice_module**
-
-
-NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_slice_module module. When the slice directive and unnamed regex captures are configured or when a background cache update happens, unauthenticated attackers can send requests that may cause uninitialized memory access in the NGINX worker process, leading to limited disclosure of memory or a restart.
+NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_charset_module module. When content is served or proxied through a location block with both source_charset utf-8; and a charset directive (for example, charset koi8-r;) configured, remote, unauthenticated attackers can send requests (in conjunction with conditions beyond their control) to cause a heap buffer over-read in the NGINX worker process, leading to limited disclosure of memory or a restart.
 
 
 |                    |                                                                 |
 |--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 8.8                                                             |
-| Published:         | 2026-07-15                                                      |
-| Affected versions: | 1.15.8 and later, before 1.30.4 1.31.0 and later, before 1.31.3 |
+| CVSS score:        | 6.3                                                             |
+| Published:         | 2026-06-17                                                      |
+| Affected versions: | 0.3.50 and later, before 1.30.3 1.31.0 and later, before 1.31.2 |
 
 
 References:
 
-* <https://my.f5.com/manage/s/article/K000162100>
+* <https://my.f5.com/manage/s/article/K000161585>
 * <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-60005>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-60005>
-
-## CVE-2026-42055 (Medium) {#cve-2026-42055}
-
-**Buffer overflow in the ngx_http_proxy_v2_module and ngx_http_grpc_module**
-
-
-NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_proxy_v2_module and ngx_http_grpc_module modules. This vulnerability exists when the proxy_http_version to 2 or grpc_pass directives are used to proxy HTTP/2 traffic, the ignore_invalid_headers directive is set to off, and the large_client_header_buffers directive size is larger than 2 megabytes. A remote, unauthenticated attacker, along with conditions beyond their control, could send large headers while creating an upstream...
-
-
-|                    |                                                                  |
-|--------------------|------------------------------------------------------------------|
-| CVSS score:        | 9.2                                                              |
-| Published:         | 2026-06-17                                                       |
-| Affected versions: | 1.13.10 and later, before 1.30.3 1.31.0 and later, before 1.31.2 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000161584>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-42055>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-42055>
-
-## CVE-2026-9256 (Medium) {#cve-2026-9256}
-
-**Buffer overflow in the ngx_http_rewrite_module**
-
-
-NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_rewrite_module module. This vulnerability exists when a rewrite directive uses a regex pattern with distinct, overlapping Perl-Compatible Regular Expression (PCRE) captures (for example, \^/((.))$) and a replacement string that references multiple such captures (for example, $1$2) in a redirect or arguments context. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending...
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 9.2                                                             |
-| Published:         | 2026-05-22                                                      |
-| Affected versions: | 0.1.17 and later, before 1.30.2 1.31.0 and later, before 1.31.1 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000161377>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-9256>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-9256>
+* <https://www.cve.org/CVERecord?id=CVE-2026-48142>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-48142>
 
 ## CVE-2026-40460 (Medium) {#cve-2026-40460}
 
@@ -765,93 +1294,27 @@ References:
 * <https://www.cve.org/CVERecord?id=CVE-2026-42926>
 * <https://nvd.nist.gov/vuln/detail/CVE-2026-42926>
 
-## CVE-2026-42945 (Medium) {#cve-2026-42945}
+## CVE-2026-42934 (Medium) {#cve-2026-42934}
 
-**Buffer overflow in the ngx_http_rewrite_module**
-
-
-NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_rewrite_module module. This vulnerability exists when the rewrite directive is followed by a rewrite, if, or set directive and an unnamed Perl-Compatible Regular Expression (PCRE) capture (for example, $1, $2) with a replacement string that includes a question mark (?). An unauthenticated attacker along with conditions beyond its control can exploit this vulnerability by sending crafted HTTP requests. This may cause a heap...
+**Buffer overread in the ngx_http_charset_module**
 
 
-|                    |                                 |
-|--------------------|---------------------------------|
-| CVSS score:        | 9.2                             |
-| Published:         | 2026-05-13                      |
-| Affected versions: | 0.6.27 and later, before 1.30.1 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000161019>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-42945>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-42945>
-
-## CVE-2026-42946 (Medium) {#cve-2026-42946}
-
-**Buffer overread in the ngx_http_scgi_module and ngx_http_uwsgi_module**
-
-
-A vulnerability exists in the ngx_http_scgi_module and ngx_http_uwsgi_module modules that may result in excessive memory allocation or an over-read of data. When scgi_pass or uwsgi_pass is configured, an unauthenticated attacker with man-in-the-middle (MITM) ability to control responses from an upstream server may be able to read the memory of the NGINX worker process or restart it. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_charset_module module. When charset, source_charset, and charset_map and proxy_pass with disabled buffering ("off") directives are configured, unauthenticated attackers can send requests that with conditions beyond the attackers' control to cause a heap buffer over-read in the NGINX worker process, leading to limited disclosure of memory or a restart.
 
 
 |                    |                                 |
 |--------------------|---------------------------------|
-| CVSS score:        | 8.3                             |
+| CVSS score:        | 6.3                             |
 | Published:         | 2026-05-13                      |
-| Affected versions: | 0.8.42 and later, before 1.30.1 |
+| Affected versions: | 0.3.50 and later, before 1.30.1 |
 
 
 References:
 
-* <https://my.f5.com/manage/s/article/K000161027>
+* <https://my.f5.com/manage/s/article/K000161028>
 * <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-42946>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-42946>
-
-## CVE-2026-27654 (Medium) {#cve-2026-27654}
-
-**Buffer overflow in ngx_http_dav_module**
-
-
-NGINX Open Source and NGINX Plus have a vulnerability in the ngx_http_dav_module module that might allow an attacker to trigger a buffer overflow to the NGINX worker process; this vulnerability may result in termination of the NGINX worker process or modification of source or destination file names outside the document root. This issue affects NGINX Open Source and NGINX Plus when the configuration file uses DAV module MOVE or COPY methods, prefix location (nonregular expression location...
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 8.8                                                             |
-| Published:         | 2026-03-24                                                      |
-| Affected versions: | 0.5.13 and later, before 1.28.3 1.29.0 and later, before 1.29.7 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000160382>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-27654>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-27654>
-
-## CVE-2026-27784 (Medium) {#cve-2026-27784}
-
-**Buffer overflow in the ngx_http_mp4_module**
-
-
-The 32-bit implementation of NGINX Open Source has a vulnerability in the ngx_http_mp4_module module, which might allow an attacker to over-read or over-write NGINX worker memory resulting in its termination, using a specially crafted MP4 file. The issue only affects 32-bit NGINX Open Source if it is built with the ngx_http_mp4_module module and the mp4 directive is used in the configuration file. Additionally, the attack is possible only if an attacker can trigger the processing of a specially...
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 8.5                                                             |
-| Published:         | 2026-03-24                                                      |
-| Affected versions: | 1.1.19 and later, before 1.28.3 1.29.0 and later, before 1.29.7 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000160364>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-27784>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-27784>
+* <https://www.cve.org/CVERecord?id=CVE-2026-42934>
+* <https://nvd.nist.gov/vuln/detail/CVE-2026-42934>
 
 ## CVE-2026-28753 (Medium) {#cve-2026-28753}
 
@@ -897,49 +1360,27 @@ References:
 * <https://www.cve.org/CVERecord?id=CVE-2026-28755>
 * <https://nvd.nist.gov/vuln/detail/CVE-2026-28755>
 
-## CVE-2026-32647 (Medium) {#cve-2026-32647}
+## CVE-2025-53859 (Medium) {#cve-2025-53859}
 
-**Buffer overflow in the ngx_http_mp4_module**
-
-
-NGINX Open Source and NGINX Plus have a vulnerability in the ngx_http_mp4_module module, which might allow an attacker to trigger a buffer over-read or over-write to the NGINX worker memory resulting in its termination or possibly code execution, using a specially crafted MP4 file. This issue affects NGINX Open Source and NGINX Plus if it is built with the ngx_http_mp4_module module and the mp4 directive is used in the configuration file. Additionally, the attack is possible only if an attacker...
+**Buffer overread in the ngx_mail_smtp_module**
 
 
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 8.5                                                             |
-| Published:         | 2026-03-24                                                      |
-| Affected versions: | 1.1.19 and later, before 1.28.3 1.29.0 and later, before 1.29.7 |
+NGINX Open Source and NGINX Plus have a vulnerability in the ngx_mail_smtp_module that might allow an unauthenticated attacker to over-read NGINX SMTP authentication process memory; as a result, the server side may leak arbitrary bytes sent in a request to the authentication server. This issue happens during the NGINX SMTP authentication process and requires the attacker to make preparations against the target system to extract the leaked data. The issue affects NGINX only if (1) it is built...
 
 
-References:
-
-* <https://my.f5.com/manage/s/article/K000160366>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-32647>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-32647>
-
-## CVE-2026-1642 (Medium) {#cve-2026-1642}
-
-**SSL upstream injection**
-
-
-A vulnerability exists in NGINX OSS and NGINX Plus when configured to proxy to upstream Transport Layer Security (TLS) servers. An attacker with a man-in-the-middle (MITM) position on the upstream server side—along with conditions beyond the attacker's control—may be able to inject plain text data into the response from an upstream proxied server. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
-
-
-|                    |                                                                |
-|--------------------|----------------------------------------------------------------|
-| CVSS score:        | 8.2                                                            |
-| Published:         | 2026-02-04                                                     |
-| Affected versions: | 1.3.0 and later, before 1.28.2 1.29.0 and later, before 1.29.5 |
+|                    |                                 |
+|--------------------|---------------------------------|
+| CVSS score:        | 6.3                             |
+| Published:         | 2025-08-13                      |
+| Affected versions: | 0.7.22 and later, before 1.29.1 |
 
 
 References:
 
-* <https://my.f5.com/manage/s/article/K000159824>
+* <https://my.f5.com/manage/s/article/K000152786>
 * <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-1642>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-1642>
+* <https://www.cve.org/CVERecord?id=CVE-2025-53859>
+* <https://nvd.nist.gov/vuln/detail/CVE-2025-53859>
 
 ## CVE-2025-23419 (Medium) {#cve-2025-23419}
 
@@ -962,6 +1403,28 @@ References:
 * <https://nginx.org/en/security_advisories.html>
 * <https://www.cve.org/CVERecord?id=CVE-2025-23419>
 * <https://nvd.nist.gov/vuln/detail/CVE-2025-23419>
+
+## CVE-2024-7347 (Medium) {#cve-2024-7347}
+
+**Buffer overread in the ngx_http_mp4_module**
+
+
+NGINX Open Source and NGINX Plus have a vulnerability in the ngx_http_mp4_module, which might allow an attacker to over-read NGINX worker memory resulting in its termination, using a specially crafted mp4 file. The issue only affects NGINX if it is built with the ngx_http_mp4_module and the mp4 directive is used in the configuration file. Additionally, the attack is possible only if an attacker can trigger the processing of a specially crafted mp4 file with the ngx_http_mp4_module. Note:...
+
+
+|                    |                                                                 |
+|--------------------|-----------------------------------------------------------------|
+| CVSS score:        | 5.7                                                             |
+| Published:         | 2024-08-14                                                      |
+| Affected versions: | 1.5.13 and later, before 1.26.2 1.27.0 and later, before 1.27.1 |
+
+
+References:
+
+* <https://mailman.nginx.org/pipermail/nginx-announce/2024/UUOCLLONPR6244YQYU65PO5LB7JDYCWM.html>
+* <https://nginx.org/en/security_advisories.html>
+* <https://www.cve.org/CVERecord?id=CVE-2024-7347>
+* <https://nvd.nist.gov/vuln/detail/CVE-2024-7347>
 
 ## CVE-2024-31079 (Medium) {#cve-2024-31079}
 
@@ -1051,50 +1514,6 @@ References:
 * <https://www.cve.org/CVERecord?id=CVE-2024-35200>
 * <https://nvd.nist.gov/vuln/detail/CVE-2024-35200>
 
-## CVE-2022-41741 (Medium) {#cve-2022-41741}
-
-**Memory corruption in the ngx_http_mp4_module**
-
-
-NGINX Open Source before versions 1.23.2 and 1.22.1, NGINX Open Source Subscription before versions R2 P1 and R1 P1, and NGINX Plus before versions R27 P1 and R26 P1 have a vulnerability in the module ngx_http_mp4_module that might allow a local attacker to corrupt NGINX worker memory, resulting in its termination or potential other impact using a specially crafted audio or video file. The issue affects only NGINX products that are built with the ngx_http_mp4_module, when the mp4 directive is...
-
-
-|                    |                                                                                               |
-|--------------------|-----------------------------------------------------------------------------------------------|
-| CVSS score:        | 7.0                                                                                           |
-| Published:         | 2022-10-19                                                                                    |
-| Affected versions: | 1.0.7 and later, before 1.0.16 1.1.3 and later, before 1.22.1 1.23.0 and later, before 1.23.2 |
-
-
-References:
-
-* <https://mailman.nginx.org/pipermail/nginx-announce/2022/RBRRON6PYBJJM2XIAPQBFBVLR4Q6IHRA.html>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2022-41741>
-* <https://nvd.nist.gov/vuln/detail/CVE-2022-41741>
-
-## CVE-2022-41742 (Medium) {#cve-2022-41742}
-
-**Memory disclosure in the ngx_http_mp4_module**
-
-
-NGINX Open Source before versions 1.23.2 and 1.22.1, NGINX Open Source Subscription before versions R2 P1 and R1 P1, and NGINX Plus before versions R27 P1 and R26 P1 have a vulnerability in the module ngx_http_mp4_module that might allow a local attacker to cause a worker process crash, or might result in worker process memory disclosure by using a specially crafted audio or video file. The issue affects only NGINX products that are built with the module ngx_http_mp4_module, when the mp4...
-
-
-|                    |                                                                                               |
-|--------------------|-----------------------------------------------------------------------------------------------|
-| CVSS score:        | 7.1                                                                                           |
-| Published:         | 2022-10-19                                                                                    |
-| Affected versions: | 1.0.7 and later, before 1.0.16 1.1.3 and later, before 1.22.1 1.23.0 and later, before 1.23.2 |
-
-
-References:
-
-* <https://mailman.nginx.org/pipermail/nginx-announce/2022/RBRRON6PYBJJM2XIAPQBFBVLR4Q6IHRA.html>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2022-41742>
-* <https://nvd.nist.gov/vuln/detail/CVE-2022-41742>
-
 ## CVE-2021-23017 (Medium) {#cve-2021-23017}
 
 **1-byte memory overwrite in resolver**
@@ -1116,49 +1535,49 @@ References:
 * <https://www.cve.org/CVERecord?id=CVE-2021-23017>
 * <https://nvd.nist.gov/vuln/detail/CVE-2021-23017>
 
-## CVE-2019-9511 (Medium) {#cve-2019-9511}
+## CVE-2018-16843 (Medium) {#cve-2018-16843}
 
-**Excessive CPU usage in HTTP/2 with small window updates**
+**Excessive memory usage in HTTP/2**
 
 
-Some HTTP/2 implementations are vulnerable to window size manipulation and stream prioritization manipulation, potentially leading to a denial of service. The attacker requests a large amount of data from a specified resource over multiple streams. They manipulate window size and stream priority to force the server to queue the data in 1-byte chunks. Depending on how efficiently this data is queued, this can consume excess CPU, memory, or both.
+nginx before versions 1.15.6 and 1.14.1 has a vulnerability in the implementation of HTTP/2 that can allow for excessive memory consumption. This issue affects nginx compiled with the ngx_http_v2_module (not compiled by default) if the 'http2' option of the 'listen' directive is used in a configuration file.
 
 
 |                    |                                                                |
 |--------------------|----------------------------------------------------------------|
-| CVSS score:        | 7.5                                                            |
-| Published:         | 2019-08-13                                                     |
-| Affected versions: | 1.9.5 and later, before 1.16.1 1.17.0 and later, before 1.17.3 |
+| CVSS score:        | 5.3                                                            |
+| Published:         | 2018-11-07                                                     |
+| Affected versions: | 1.9.5 and later, before 1.14.1 1.15.0 and later, before 1.15.6 |
 
 
 References:
 
-* <https://mailman.nginx.org/pipermail/nginx-announce/2019/000249.html>
+* <https://mailman.nginx.org/pipermail/nginx-announce/2018/000220.html>
 * <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2019-9511>
-* <https://nvd.nist.gov/vuln/detail/CVE-2019-9511>
+* <https://www.cve.org/CVERecord?id=CVE-2018-16843>
+* <https://nvd.nist.gov/vuln/detail/CVE-2018-16843>
 
-## CVE-2018-16845 (Medium) {#cve-2018-16845}
+## CVE-2018-16844 (Medium) {#cve-2018-16844}
 
-**Memory disclosure in the ngx_http_mp4_module**
-
-
-nginx before versions 1.15.6, 1.14.1 has a vulnerability in the ngx_http_mp4_module, which might allow an attacker to cause infinite loop in a worker process, cause a worker process crash, or might result in worker process memory disclosure by using a specially crafted mp4 file. The issue only affects nginx if it is built with the ngx_http_mp4_module (the module is not built by default) and the .mp4. directive is used in the configuration file. Further, the attack is only possible if an attacker...
+**Excessive CPU usage in HTTP/2**
 
 
-|                    |                                                                                               |
-|--------------------|-----------------------------------------------------------------------------------------------|
-| CVSS score:        | 8.2                                                                                           |
-| Published:         | 2018-11-07                                                                                    |
-| Affected versions: | 1.0.7 and later, before 1.0.16 1.1.3 and later, before 1.14.1 1.15.0 and later, before 1.15.6 |
+nginx before versions 1.15.6 and 1.14.1 has a vulnerability in the implementation of HTTP/2 that can allow for excessive CPU usage. This issue affects nginx compiled with the ngx_http_v2_module (not compiled by default) if the 'http2' option of the 'listen' directive is used in a configuration file.
+
+
+|                    |                                                                |
+|--------------------|----------------------------------------------------------------|
+| CVSS score:        | 5.3                                                            |
+| Published:         | 2018-11-07                                                     |
+| Affected versions: | 1.9.5 and later, before 1.14.1 1.15.0 and later, before 1.15.6 |
 
 
 References:
 
-* <https://mailman.nginx.org/pipermail/nginx-announce/2018/000221.html>
+* <https://mailman.nginx.org/pipermail/nginx-announce/2018/000220.html>
 * <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2018-16845>
-* <https://nvd.nist.gov/vuln/detail/CVE-2018-16845>
+* <https://www.cve.org/CVERecord?id=CVE-2018-16844>
+* <https://nvd.nist.gov/vuln/detail/CVE-2018-16844>
 
 ## CVE-2017-7529 (Medium) {#cve-2017-7529}
 
@@ -1389,270 +1808,6 @@ References:
 * <https://nginx.org/en/security_advisories.html>
 * <https://www.cve.org/CVERecord?id=CVE-2011-4315>
 * <https://nvd.nist.gov/vuln/detail/CVE-2011-4315>
-
-## CVE-2026-120993 (Low) {#cve-2026-120993}
-
-**NULL pointer dereference when using PROXY protocol version 2**
-
-
-When NGINX Plus or NGINX Open Source is configured to use the ngx_stream_ssl_module module with dynamic certificate loading and the ngx_stream_proxy_module module with the proxy_protocol v2 directive, an abbreviated SSL handshake can cause a worker process to terminate.
-
-
-|                    |                                 |
-|--------------------|---------------------------------|
-| CVSS score:        | 6.9                             |
-| Published:         | 2026-11-18                      |
-| Affected versions: | 1.31.4 and later, before 1.31.9 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000163932>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-120993>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-120993>
-
-## CVE-2026-123640 (Low) {#cve-2026-123640}
-
-**Insufficient validation in stream ssl_preread module**
-
-
-Description When NGINX Plus or NGINX Open Source is configured with the ngx_stream_ssl_preread_module module, a specially crafted ClientHello message from an unauthenticated attacker causes forged values of the ngx_stream_ssl_preread_module variables, affecting virtual server selection. In addition, it may also cause a disagreement with a proxied server terminating the SSL/TLS connection without Transport Layer Security (TLS) 1.3 support.
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 6.9                                                             |
-| Published:         | 2026-11-18                                                      |
-| Affected versions: | 1.15.2 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000163935>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-123640>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-123640>
-
-## CVE-2026-125283 (Low) {#cve-2026-125283}
-
-**Buffer overflow when using alias with try_files**
-
-
-When NGINX Plus or NGINX Open Source is configured to use the try_files and alias directives with a map variable, certain combinations of regular expression captures in map and try_files can cause a segmentation fault in an NGINX worker process.
-
-
-|                    |                                                                |
-|--------------------|----------------------------------------------------------------|
-| CVSS score:        | 6.9                                                            |
-| Published:         | 2026-11-18                                                     |
-| Affected versions: | 0.9.6 and later, before 1.30.7 1.31.0 and later, before 1.31.9 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000163933>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-125283>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-125283>
-
-## CVE-2026-48142 (Low) {#cve-2026-48142}
-
-**Buffer overread in the ngx_http_charset_module**
-
-
-NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_charset_module module. When content is served or proxied through a location block with both source_charset utf-8; and a charset directive (for example, charset koi8-r;) configured, remote, unauthenticated attackers can send requests (in conjunction with conditions beyond their control) to cause a heap buffer over-read in the NGINX worker process, leading to limited disclosure of memory or a restart.
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 6.3                                                             |
-| Published:         | 2026-06-17                                                      |
-| Affected versions: | 0.3.50 and later, before 1.30.3 1.31.0 and later, before 1.31.2 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000161585>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-48142>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-48142>
-
-## CVE-2026-42934 (Low) {#cve-2026-42934}
-
-**Buffer overread in the ngx_http_charset_module**
-
-
-NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_charset_module module. When charset, source_charset, and charset_map and proxy_pass with disabled buffering ("off") directives are configured, unauthenticated attackers can send requests that with conditions beyond the attackers' control to cause a heap buffer over-read in the NGINX worker process, leading to limited disclosure of memory or a restart.
-
-
-|                    |                                 |
-|--------------------|---------------------------------|
-| CVSS score:        | 6.3                             |
-| Published:         | 2026-05-13                      |
-| Affected versions: | 0.3.50 and later, before 1.30.1 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000161028>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-42934>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-42934>
-
-## CVE-2026-27651 (Low) {#cve-2026-27651}
-
-**NULL pointer dereference while using CRAM-MD5 or APOP**
-
-
-When the ngx_mail_auth_http_module module is enabled on NGINX Plus or NGINX Open Source, undisclosed requests can cause worker processes to terminate. This issue may occur when (1) CRAM-MD5 or APOP authentication is enabled, and (2) the authentication server permits retry by returning the Auth-Wait response header. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 8.7                                                             |
-| Published:         | 2026-03-24                                                      |
-| Affected versions: | 0.5.15 and later, before 1.28.3 1.29.0 and later, before 1.29.7 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000160383>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2026-27651>
-* <https://nvd.nist.gov/vuln/detail/CVE-2026-27651>
-
-## CVE-2025-53859 (Low) {#cve-2025-53859}
-
-**Buffer overread in the ngx_mail_smtp_module**
-
-
-NGINX Open Source and NGINX Plus have a vulnerability in the ngx_mail_smtp_module that might allow an unauthenticated attacker to over-read NGINX SMTP authentication process memory; as a result, the server side may leak arbitrary bytes sent in a request to the authentication server. This issue happens during the NGINX SMTP authentication process and requires the attacker to make preparations against the target system to extract the leaked data. The issue affects NGINX only if (1) it is built...
-
-
-|                    |                                 |
-|--------------------|---------------------------------|
-| CVSS score:        | 6.3                             |
-| Published:         | 2025-08-13                      |
-| Affected versions: | 0.7.22 and later, before 1.29.1 |
-
-
-References:
-
-* <https://my.f5.com/manage/s/article/K000152786>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2025-53859>
-* <https://nvd.nist.gov/vuln/detail/CVE-2025-53859>
-
-## CVE-2024-7347 (Low) {#cve-2024-7347}
-
-**Buffer overread in the ngx_http_mp4_module**
-
-
-NGINX Open Source and NGINX Plus have a vulnerability in the ngx_http_mp4_module, which might allow an attacker to over-read NGINX worker memory resulting in its termination, using a specially crafted mp4 file. The issue only affects NGINX if it is built with the ngx_http_mp4_module and the mp4 directive is used in the configuration file. Additionally, the attack is possible only if an attacker can trigger the processing of a specially crafted mp4 file with the ngx_http_mp4_module. Note:...
-
-
-|                    |                                                                 |
-|--------------------|-----------------------------------------------------------------|
-| CVSS score:        | 5.7                                                             |
-| Published:         | 2024-08-14                                                      |
-| Affected versions: | 1.5.13 and later, before 1.26.2 1.27.0 and later, before 1.27.1 |
-
-
-References:
-
-* <https://mailman.nginx.org/pipermail/nginx-announce/2024/UUOCLLONPR6244YQYU65PO5LB7JDYCWM.html>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2024-7347>
-* <https://nvd.nist.gov/vuln/detail/CVE-2024-7347>
-
-## CVE-2019-9513 (Low) {#cve-2019-9513}
-
-**Excessive CPU usage in HTTP/2 with priority changes**
-
-
-Some HTTP/2 implementations are vulnerable to resource loops, potentially leading to a denial of service. The attacker creates multiple request streams and continually shuffles the priority of the streams in a way that causes substantial churn to the priority tree. This can consume excess CPU.
-
-
-|                    |                                                                |
-|--------------------|----------------------------------------------------------------|
-| CVSS score:        | 7.5                                                            |
-| Published:         | 2019-08-13                                                     |
-| Affected versions: | 1.9.5 and later, before 1.16.1 1.17.0 and later, before 1.17.3 |
-
-
-References:
-
-* <https://mailman.nginx.org/pipermail/nginx-announce/2019/000249.html>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2019-9513>
-* <https://nvd.nist.gov/vuln/detail/CVE-2019-9513>
-
-## CVE-2019-9516 (Low) {#cve-2019-9516}
-
-**Excessive memory usage in HTTP/2 with zero length headers**
-
-
-Some HTTP/2 implementations are vulnerable to a header leak, potentially leading to a denial of service. The attacker sends a stream of headers with a 0-length header name and 0-length header value, optionally Huffman encoded into 1-byte or greater headers. Some implementations allocate memory for these headers and keep the allocation alive until the session dies. This can consume excess memory.
-
-
-|                    |                                                                |
-|--------------------|----------------------------------------------------------------|
-| CVSS score:        | 7.5                                                            |
-| Published:         | 2019-08-13                                                     |
-| Affected versions: | 1.9.5 and later, before 1.16.1 1.17.0 and later, before 1.17.3 |
-
-
-References:
-
-* <https://mailman.nginx.org/pipermail/nginx-announce/2019/000249.html>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2019-9516>
-* <https://nvd.nist.gov/vuln/detail/CVE-2019-9516>
-
-## CVE-2018-16843 (Low) {#cve-2018-16843}
-
-**Excessive memory usage in HTTP/2**
-
-
-nginx before versions 1.15.6 and 1.14.1 has a vulnerability in the implementation of HTTP/2 that can allow for excessive memory consumption. This issue affects nginx compiled with the ngx_http_v2_module (not compiled by default) if the 'http2' option of the 'listen' directive is used in a configuration file.
-
-
-|                    |                                                                |
-|--------------------|----------------------------------------------------------------|
-| CVSS score:        | 5.3                                                            |
-| Published:         | 2018-11-07                                                     |
-| Affected versions: | 1.9.5 and later, before 1.14.1 1.15.0 and later, before 1.15.6 |
-
-
-References:
-
-* <https://mailman.nginx.org/pipermail/nginx-announce/2018/000220.html>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2018-16843>
-* <https://nvd.nist.gov/vuln/detail/CVE-2018-16843>
-
-## CVE-2018-16844 (Low) {#cve-2018-16844}
-
-**Excessive CPU usage in HTTP/2**
-
-
-nginx before versions 1.15.6 and 1.14.1 has a vulnerability in the implementation of HTTP/2 that can allow for excessive CPU usage. This issue affects nginx compiled with the ngx_http_v2_module (not compiled by default) if the 'http2' option of the 'listen' directive is used in a configuration file.
-
-
-|                    |                                                                |
-|--------------------|----------------------------------------------------------------|
-| CVSS score:        | 5.3                                                            |
-| Published:         | 2018-11-07                                                     |
-| Affected versions: | 1.9.5 and later, before 1.14.1 1.15.0 and later, before 1.15.6 |
-
-
-References:
-
-* <https://mailman.nginx.org/pipermail/nginx-announce/2018/000220.html>
-* <https://nginx.org/en/security_advisories.html>
-* <https://www.cve.org/CVERecord?id=CVE-2018-16844>
-* <https://nvd.nist.gov/vuln/detail/CVE-2018-16844>
 
 ## CVE-2009-3898 (Low) {#cve-2009-3898}
 

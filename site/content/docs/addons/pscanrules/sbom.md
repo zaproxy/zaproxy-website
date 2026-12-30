@@ -8,10 +8,10 @@ aliases:
 cascade:
   addon:
     id: pscanrules
-    version: '80'
+    version: '81'
 sbom:
   format: CycloneDX
-  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/pscanrules-v80/bom.json
+  downloadUrl: https://github.com/zaproxy/zap-extensions/releases/download/pscanrules-v81/bom.json
   components:
   - name: ST4
     version: 4.3.4
@@ -182,7 +182,7 @@ sbom:
     version: 2.7.4
     licenses: HSQLDB License, a BSD open source license
   - name: htmlunit-csp
-    version: 5.9.0
+    version: 5.10.0
     licenses: Apache-2.0
   - name: httpclient5
     version: 5.6.4
@@ -206,28 +206,28 @@ sbom:
     version: '2.23'
     licenses: Apache-2.0
   - name: jackson-bom
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-core
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-core-asl
     version: 1.9.13
     licenses: Apache-2.0
   - name: jackson-databind
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-dataformat-xml
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-dataformat-yaml
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-datatype-jdk8
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: jackson-datatype-jsr310
-    version: 2.23.0
+    version: 2.23.1
     licenses: Apache-2.0
   - name: java-diff-utils
     version: '4.12'
@@ -362,7 +362,7 @@ sbom:
     version: 4.1.134.Final
     licenses: Apache-2.0
   - name: network
-    version: 0.34.0
+    version: 0.35.0
     licenses: ''
   - name: opentest4j
     version: 1.3.0

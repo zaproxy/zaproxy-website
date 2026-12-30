@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: client
-    version: 0.36.0
+    version: 0.37.0
 ---
 
 # Client Side Integration

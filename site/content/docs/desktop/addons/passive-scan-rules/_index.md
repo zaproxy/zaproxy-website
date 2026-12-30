@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: pscanrules
-    version: 80.0.0
+    version: 81.0.0
 ---
 
 # Passive Scan Rules

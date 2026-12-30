@@ -6,7 +6,7 @@ weight: 1
 cascade:
   addon:
     id: grpc
-    version: 0.2.0
+    version: 0.3.0
 ---
 
 # gRPC Support
@@ -43,7 +43,7 @@ This is the Base64 encoded form of the binary text received by ZAP.
 
 AAAAAIYJZCZMzMzcXkAVrseHQhi5YCDqrcDlJCixqAM1QEIPADOQSGVsbG8sIFByb3RvYnVmIUJMCgsxMjMgTWFpbiBTdBIGT X1DaXR5GgUxMjMONSIuCgtIZWxsbyBXb3JsZBIITXkgV29ybGQaCllvdXIgV29ybGQiCU91ciBXb3JsZEjqrcDLJA==
 
-On the left side, we have the original message retrieved by the gRPC endpoint in the backend. On the right side, we have the decoded message from the above encoded text, processed by the ZAP gRPC addon.
+On the left side, we have the original message retrieved by the gRPC endpoint in the backend. On the right side, we have the decoded message from the above encoded text, processed by the ZAP gRPC add-on.
 
 ![OriginalMessage](/docs/desktop/addons/grpc-support/images/original-message.png) ![DecodedMessage](/docs/desktop/addons/grpc-support/images/decoded-message.png)
 

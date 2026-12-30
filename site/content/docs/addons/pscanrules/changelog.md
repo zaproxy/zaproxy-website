@@ -6,13 +6,25 @@ weight: 1
 cascade:
   addon:
     id: pscanrules
-    version: '80'
+    version: '81'
 ---
 
 # Changelog
 All notable changes to this add-on will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## [81] - 2026-12-30
+### Changed
+- Updated nginx known vulnerabilities from the nginx security advisories.
+- Updated Apache HTTP Server known vulnerabilities from the Apache HTTP Server project CVE records.
+- Updated PHP known vulnerabilities from the php-src security advisories.
+- The Server Side Technology Version with Known Vulnerabilities scan rule now uses the CVSS severity of the CVE for nginx vulnerabilities, as nginx no longer rates its own advisories. Vulnerabilities without a CVSS score keep their current severity, or are medium if new.
+
+### Fixed
+- Improve JavaScript processing performance of the Information Disclosure - Suspicious Comments scan rule while retaining its existing comment extraction.
+- Loosely Scoped Cookie scan rule no longer fails when the response also sets an invalid cookie or a cookie with the same name and no domain.
+- HTTP Server Response Header scan rule: reduce false positives for Server headers that contain digits but no version number (e.g. `AmazonS3`, `CDN77-Turbo`) (Issue 9160).
 
 ## [80] - 2026-12-02
 ### Changed
@@ -750,6 +762,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 
 
+[81]: https://github.com/zaproxy/zap-extensions/releases/pscanrules-v81
 [80]: https://github.com/zaproxy/zap-extensions/releases/pscanrules-v80
 [79]: https://github.com/zaproxy/zap-extensions/releases/pscanrules-v79
 [78]: https://github.com/zaproxy/zap-extensions/releases/pscanrules-v78
