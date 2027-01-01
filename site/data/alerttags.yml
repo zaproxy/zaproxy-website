@@ -1123,11 +1123,17 @@ CVE-2026-130807:
 CVE-2026-130902:
   link: https://nvd.nist.gov/vuln/detail/cve-2026-130902
 
+CVE-2026-132779:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-132779
+
 CVE-2026-135118:
   link: https://nvd.nist.gov/vuln/detail/cve-2026-135118
 
 CVE-2026-136280:
   link: https://nvd.nist.gov/vuln/detail/cve-2026-136280
+
+CVE-2026-137663:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-137663
 
 CVE-2026-137827:
   link: https://nvd.nist.gov/vuln/detail/cve-2026-137827
@@ -1143,6 +1149,21 @@ CVE-2026-138785:
 
 CVE-2026-140065:
   link: https://nvd.nist.gov/vuln/detail/cve-2026-140065
+
+CVE-2026-141128:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-141128
+
+CVE-2026-141132:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-141132
+
+CVE-2026-141133:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-141133
+
+CVE-2026-141135:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-141135
+
+CVE-2026-141138:
+  link: https://nvd.nist.gov/vuln/detail/cve-2026-141138
 
 CVE-2026-141404:
   link: https://nvd.nist.gov/vuln/detail/cve-2026-141404
