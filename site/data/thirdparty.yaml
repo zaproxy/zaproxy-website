@@ -181,6 +181,11 @@ integrations:
     link: https://www.faradaysec.com/
     license: 'Open source community edition'
 
+  - name: 'scanfuse'
+    link: https://github.com/gencay-e/scanfuse
+    license: 'Free, open source'
+    notes: 'Merges ZAP XML reports with the results of other scanners into one report.'
+
   - name: 'Sn1per'
     link: https://github.com/1N3/Sn1per
     license: 'Open source community edition'
