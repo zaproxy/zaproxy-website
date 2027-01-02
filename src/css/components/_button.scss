@@ -12,12 +12,13 @@
 }
 
 .button--blue {
-  background: var(--blue);
+  background: var(--button-blue-bg);
   margin-bottom: 10px;
 }
 
 .button--orange {
   background: var(--orange);
+  color: var(--button-orange-text);
 }
 
 .button--arrow-link {
@@ -25,4 +26,10 @@
   width: 60px;
   height: 60px;
   border-radius: 100%;
+}
+
+
+// Chevron inside orange arrow buttons follows the button text color
+.button--orange.button--arrow-link svg path {
+  stroke: var(--button-orange-text);
 }

@@ -14,6 +14,46 @@ function removeAllChildNodes(parent) {
 }
 
 document.addEventListener("DOMContentLoaded", function() {
+  // Theme toggle: system (default) -> light -> dark. Choice kept in localStorage.
+  const themeToggle = document.getElementById("theme-toggle");
+  if (themeToggle) {
+    const modes = ["system", "light", "dark"];
+    const label = document.getElementById("theme-toggle-label");
+    const readMode = () => {
+      try {
+        const t = localStorage.getItem("theme");
+        return modes.includes(t) ? t : "system";
+      } catch {
+        return "system";
+      }
+    };
+    const applyMode = (mode) => {
+      if (mode === "system") {
+        document.documentElement.removeAttribute("data-theme");
+      } else {
+        document.documentElement.setAttribute("data-theme", mode);
+      }
+      themeToggle.setAttribute("data-theme-mode", mode);
+      const next = modes[(modes.indexOf(mode) + 1) % modes.length];
+      label.textContent = "Theme: " + mode;
+      themeToggle.setAttribute("title", "Theme: " + mode + ". Switch to " + next);
+    };
+    applyMode(readMode());
+    themeToggle.addEventListener("click", function() {
+      const next = modes[(modes.indexOf(readMode()) + 1) % modes.length];
+      try {
+        if (next === "system") {
+          localStorage.removeItem("theme");
+        } else {
+          localStorage.setItem("theme", next);
+        }
+      } catch {
+        // Storage unavailable: still apply for this page view.
+      }
+      applyMode(next);
+    });
+  }
+
   // Basic attempt to obfuscate emails
   Array.from(document.querySelectorAll("[data-mail]")).map(function(el) {
     el.addEventListener("mouseover", function(evt) {

@@ -28,7 +28,7 @@
 
 }
 .homepage-personas__item:hover {
-  background: var(--blue);
+  background: var(--button-blue-bg);
 
   h4, p {
     color: #fff;
@@ -166,3 +166,27 @@
 }
 
 
+
+// Hero illustrations have transparent areas designed for a white page.
+:root[data-theme="dark"] .homepage-hero__item-image svg {
+  background: #fff;
+  border-radius: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .homepage-hero__item-image svg {
+    background: #fff;
+    border-radius: 12px;
+  }
+}
+
+// Navy "Checkmarx" wordmark is unreadable on dark; render it white.
+:root[data-theme="dark"] img[src="/img/checkmarx.svg"] {
+  filter: brightness(0) invert(1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) img[src="/img/checkmarx.svg"] {
+    filter: brightness(0) invert(1);
+  }
+}

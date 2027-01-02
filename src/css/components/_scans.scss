@@ -5,11 +5,11 @@
 }
 
 .scan-result-pass {
-  color: green;
+  color: var(--pass);
 }
 
 .scan-result-fail {
-  color: red;
+  color: var(--fail);
 }
 
 .scan-result-na {
@@ -18,4 +18,13 @@
 
 .scan-result-partial {
   color: orange;
+}
+
+// Inline-styled up/down arrows in scan result shortcodes
+[style*="color: green"] {
+  color: var(--pass) !important;
+}
+
+[style*="color: red"] {
+  color: var(--fail) !important;
 }

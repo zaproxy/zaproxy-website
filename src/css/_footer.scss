@@ -1,5 +1,5 @@
 .site-footer {
-  background: var(--blue-dark);
+  background: var(--footer-bg);
   color: #fff;
   position: absolute;
   bottom: 0;
@@ -52,4 +52,9 @@
   .OutroFooter {
     font-size: 0.85em;
   }
+}
+
+// Footer icons sit on white circles; no list bullet
+.footer-social li::before {
+  display: none;
 }

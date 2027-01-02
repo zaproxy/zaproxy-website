@@ -1,7 +1,7 @@
 /* Adapted from https://github.com/jiridj/hugo-macos-terminal */
 /* window BEGIN */
 .window {
-	background: #fff;
+	background: var(--bg);
 	width: 65vw;
 	max-height: 800px;
 	max-width: 830px;

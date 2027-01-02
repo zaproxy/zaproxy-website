@@ -21,7 +21,7 @@
     @media (max-width:850px) {
       max-height: Min(30vh, 300px);
       border-radius: var(--radius);
-      border: solid 4px #eee;
+      border: solid 4px var(--grey-light);
       overflow: auto;
       margin-bottom: 16px;
 
