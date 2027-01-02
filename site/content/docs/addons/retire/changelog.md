@@ -6,13 +6,17 @@ weight: 1
 cascade:
   addon:
     id: retire
-    version: 0.71.0
+    version: 0.72.0
 ---
 
 # Changelog
 All notable changes to this add-on will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## [0.72.0] - 2027-01-02
+### Changed
+- Updated with upstream retire.js pattern changes.
 
 ## [0.71.0] - 2026-12-18
 ### Changed
@@ -369,6 +373,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 - First release.
 
+[0.72.0]: https://github.com/zaproxy/zap-extensions/releases/retire-v0.72.0
 [0.71.0]: https://github.com/zaproxy/zap-extensions/releases/retire-v0.71.0
 [0.70.0]: https://github.com/zaproxy/zap-extensions/releases/retire-v0.70.0
 [0.69.0]: https://github.com/zaproxy/zap-extensions/releases/retire-v0.69.0
